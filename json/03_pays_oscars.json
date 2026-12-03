@@ -1,0 +1,786 @@
+[
+  {
+    "code_iso": "US",
+    "films_nommes": 3938,
+    "films_gagnants": 1116,
+    "total_nominations": 9007,
+    "total_victoires": 1876
+  },
+  {
+    "code_iso": "GB",
+    "films_nommes": 666,
+    "films_gagnants": 226,
+    "total_nominations": 1686,
+    "total_victoires": 412
+  },
+  {
+    "code_iso": "FR",
+    "films_nommes": 359,
+    "films_gagnants": 94,
+    "total_nominations": 630,
+    "total_victoires": 128
+  },
+  {
+    "code_iso": "DE",
+    "films_nommes": 186,
+    "films_gagnants": 44,
+    "total_nominations": 323,
+    "total_victoires": 63
+  },
+  {
+    "code_iso": "CA",
+    "films_nommes": 176,
+    "films_gagnants": 39,
+    "total_nominations": 287,
+    "total_victoires": 52
+  },
+  {
+    "code_iso": "IT",
+    "films_nommes": 158,
+    "films_gagnants": 36,
+    "total_nominations": 271,
+    "total_victoires": 52
+  },
+  {
+    "code_iso": "JP",
+    "films_nommes": 69,
+    "films_gagnants": 22,
+    "total_nominations": 112,
+    "total_victoires": 25
+  },
+  {
+    "code_iso": "ES",
+    "films_nommes": 61,
+    "films_gagnants": 14,
+    "total_nominations": 87,
+    "total_victoires": 18
+  },
+  {
+    "code_iso": "BE",
+    "films_nommes": 52,
+    "films_gagnants": 9,
+    "total_nominations": 81,
+    "total_victoires": 14
+  },
+  {
+    "code_iso": "SE",
+    "films_nommes": 52,
+    "films_gagnants": 11,
+    "total_nominations": 89,
+    "total_victoires": 14
+  },
+  {
+    "code_iso": "DK",
+    "films_nommes": 51,
+    "films_gagnants": 10,
+    "total_nominations": 68,
+    "total_victoires": 10
+  },
+  {
+    "code_iso": "AU",
+    "films_nommes": 46,
+    "films_gagnants": 15,
+    "total_nominations": 110,
+    "total_victoires": 25
+  },
+  {
+    "code_iso": "NL",
+    "films_nommes": 44,
+    "films_gagnants": 8,
+    "total_nominations": 50,
+    "total_victoires": 8
+  },
+  {
+    "code_iso": "IE",
+    "films_nommes": 44,
+    "films_gagnants": 10,
+    "total_nominations": 101,
+    "total_victoires": 15
+  },
+  {
+    "code_iso": "CH",
+    "films_nommes": 35,
+    "films_gagnants": 10,
+    "total_nominations": 60,
+    "total_victoires": 17
+  },
+  {
+    "code_iso": "PL",
+    "films_nommes": 34,
+    "films_gagnants": 9,
+    "total_nominations": 48,
+    "total_victoires": 12
+  },
+  {
+    "code_iso": "MX",
+    "films_nommes": 34,
+    "films_gagnants": 7,
+    "total_nominations": 76,
+    "total_victoires": 13
+  },
+  {
+    "code_iso": "IN",
+    "films_nommes": 27,
+    "films_gagnants": 10,
+    "total_nominations": 78,
+    "total_victoires": 20
+  },
+  {
+    "code_iso": "NO",
+    "films_nommes": 27,
+    "films_gagnants": 4,
+    "total_nominations": 39,
+    "total_victoires": 4
+  },
+  {
+    "code_iso": "CN",
+    "films_nommes": 26,
+    "films_gagnants": 4,
+    "total_nominations": 47,
+    "total_victoires": 13
+  },
+  {
+    "code_iso": "NZ",
+    "films_nommes": 22,
+    "films_gagnants": 8,
+    "total_nominations": 82,
+    "total_victoires": 26
+  },
+  {
+    "code_iso": "IL",
+    "films_nommes": 22,
+    "films_gagnants": 1,
+    "total_nominations": 24,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "HK",
+    "films_nommes": 22,
+    "films_gagnants": 4,
+    "total_nominations": 43,
+    "total_victoires": 9
+  },
+  {
+    "code_iso": "AT",
+    "films_nommes": 20,
+    "films_gagnants": 4,
+    "total_nominations": 28,
+    "total_victoires": 4
+  },
+  {
+    "code_iso": "BR",
+    "films_nommes": 18,
+    "films_gagnants": 5,
+    "total_nominations": 28,
+    "total_victoires": 5
+  },
+  {
+    "code_iso": "SU",
+    "films_nommes": 17,
+    "films_gagnants": 4,
+    "total_nominations": 18,
+    "total_victoires": 4
+  },
+  {
+    "code_iso": "HU",
+    "films_nommes": 16,
+    "films_gagnants": 2,
+    "total_nominations": 16,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "RU",
+    "films_nommes": 15,
+    "films_gagnants": 2,
+    "total_nominations": 17,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "AR",
+    "films_nommes": 12,
+    "films_gagnants": 3,
+    "total_nominations": 14,
+    "total_victoires": 3
+  },
+  {
+    "code_iso": "ZA",
+    "films_nommes": 12,
+    "films_gagnants": 2,
+    "total_nominations": 18,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "LU",
+    "films_nommes": 12,
+    "films_gagnants": 1,
+    "total_nominations": 16,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "XC",
+    "films_nommes": 11,
+    "films_gagnants": 2,
+    "total_nominations": 11,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "YU",
+    "films_nommes": 11,
+    "films_gagnants": 1,
+    "total_nominations": 11,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "CL",
+    "films_nommes": 10,
+    "films_gagnants": 2,
+    "total_nominations": 12,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "KR",
+    "films_nommes": 10,
+    "films_gagnants": 1,
+    "total_nominations": 20,
+    "total_victoires": 4
+  },
+  {
+    "code_iso": "GR",
+    "films_nommes": 10,
+    "films_gagnants": 1,
+    "total_nominations": 18,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "FI",
+    "films_nommes": 8,
+    "films_gagnants": 0,
+    "total_nominations": 8,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "CZ",
+    "films_nommes": 8,
+    "films_gagnants": 3,
+    "total_nominations": 10,
+    "total_victoires": 4
+  },
+  {
+    "code_iso": "TR",
+    "films_nommes": 8,
+    "films_gagnants": 3,
+    "total_nominations": 18,
+    "total_victoires": 3
+  },
+  {
+    "code_iso": "PS",
+    "films_nommes": 7,
+    "films_gagnants": 1,
+    "total_nominations": 7,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "IR",
+    "films_nommes": 7,
+    "films_gagnants": 3,
+    "total_nominations": 9,
+    "total_victoires": 3
+  },
+  {
+    "code_iso": "TN",
+    "films_nommes": 7,
+    "films_gagnants": 0,
+    "total_nominations": 7,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "DZ",
+    "films_nommes": 7,
+    "films_gagnants": 1,
+    "total_nominations": 12,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "TW",
+    "films_nommes": 7,
+    "films_gagnants": 2,
+    "total_nominations": 28,
+    "total_victoires": 7
+  },
+  {
+    "code_iso": "PT",
+    "films_nommes": 6,
+    "films_gagnants": 2,
+    "total_nominations": 8,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "IS",
+    "films_nommes": 6,
+    "films_gagnants": 0,
+    "total_nominations": 6,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "VN",
+    "films_nommes": 6,
+    "films_gagnants": 2,
+    "total_nominations": 7,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "RO",
+    "films_nommes": 6,
+    "films_gagnants": 1,
+    "total_nominations": 12,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "AE",
+    "films_nommes": 5,
+    "films_gagnants": 1,
+    "total_nominations": 8,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "AF",
+    "films_nommes": 4,
+    "films_gagnants": 1,
+    "total_nominations": 4,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "TH",
+    "films_nommes": 4,
+    "films_gagnants": 0,
+    "total_nominations": 4,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "HR",
+    "films_nommes": 4,
+    "films_gagnants": 0,
+    "total_nominations": 4,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "SI",
+    "films_nommes": 3,
+    "films_gagnants": 1,
+    "total_nominations": 3,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "GE",
+    "films_nommes": 3,
+    "films_gagnants": 0,
+    "total_nominations": 3,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "CU",
+    "films_nommes": 3,
+    "films_gagnants": 0,
+    "total_nominations": 3,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "CY",
+    "films_nommes": 3,
+    "films_gagnants": 0,
+    "total_nominations": 3,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "QA",
+    "films_nommes": 3,
+    "films_gagnants": 1,
+    "total_nominations": 3,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "LB",
+    "films_nommes": 3,
+    "films_gagnants": 0,
+    "total_nominations": 3,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "SY",
+    "films_nommes": 3,
+    "films_gagnants": 0,
+    "total_nominations": 3,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "UA",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "XI",
+    "films_nommes": 2,
+    "films_gagnants": 2,
+    "total_nominations": 8,
+    "total_victoires": 2
+  },
+  {
+    "code_iso": "PH",
+    "films_nommes": 2,
+    "films_gagnants": 2,
+    "total_nominations": 12,
+    "total_victoires": 4
+  },
+  {
+    "code_iso": "CI",
+    "films_nommes": 2,
+    "films_gagnants": 1,
+    "total_nominations": 2,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "MK",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 3,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "ID",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "ZW",
+    "films_nommes": 2,
+    "films_gagnants": 1,
+    "total_nominations": 4,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "MA",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "CO",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "KW",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "SA",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "AN",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 3,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "KZ",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "MN",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "BA",
+    "films_nommes": 2,
+    "films_gagnants": 1,
+    "total_nominations": 2,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "EE",
+    "films_nommes": 2,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "KE",
+    "films_nommes": 2,
+    "films_gagnants": 1,
+    "total_nominations": 5,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "PE",
+    "films_nommes": 2,
+    "films_gagnants": 1,
+    "total_nominations": 4,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "CD",
+    "films_nommes": 2,
+    "films_gagnants": 1,
+    "total_nominations": 2,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "UY",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "KG",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "GH",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "MZ",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "CR",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "NI",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "LR",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "LI",
+    "films_nommes": 1,
+    "films_gagnants": 1,
+    "total_nominations": 1,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "TZ",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "VE",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "RW",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "MY",
+    "films_nommes": 1,
+    "films_gagnants": 1,
+    "total_nominations": 2,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "IQ",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "GL",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "YE",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "PM",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "MC",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "BT",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "MG",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "LY",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "ME",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "GT",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "XK",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "VU",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "BG",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "NP",
+    "films_nommes": 1,
+    "films_gagnants": 1,
+    "total_nominations": 1,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "KH",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "PA",
+    "films_nommes": 1,
+    "films_gagnants": 1,
+    "total_nominations": 1,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "LV",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 2,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "UG",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "JO",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "PR",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  },
+  {
+    "code_iso": "AQ",
+    "films_nommes": 1,
+    "films_gagnants": 1,
+    "total_nominations": 1,
+    "total_victoires": 1
+  },
+  {
+    "code_iso": "SK",
+    "films_nommes": 1,
+    "films_gagnants": 0,
+    "total_nominations": 1,
+    "total_victoires": 0
+  }
+]

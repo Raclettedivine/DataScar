@@ -1,0 +1,864 @@
+{
+  "par_decennie": [
+    {
+      "decennie": "1920s",
+      "total_nominations": 18,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0,
+      "realisatrices": []
+    },
+    {
+      "decennie": "1930s",
+      "total_nominations": 38,
+      "nominations_femmes": 2,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 5.3,
+      "realisatrices": [
+        {
+          "annee": 1931,
+          "nom": "Wesley Ruggles",
+          "film": "Cimarron",
+          "gagnante": false
+        },
+        {
+          "annee": 1933,
+          "nom": "George Cukor",
+          "film": "Little Women",
+          "gagnante": false
+        }
+      ]
+    },
+    {
+      "decennie": "1940s",
+      "total_nominations": 50,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0,
+      "realisatrices": []
+    },
+    {
+      "decennie": "1950s",
+      "total_nominations": 50,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0,
+      "realisatrices": []
+    },
+    {
+      "decennie": "1960s",
+      "total_nominations": 50,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0,
+      "realisatrices": []
+    },
+    {
+      "decennie": "1970s",
+      "total_nominations": 50,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 2.0,
+      "realisatrices": [
+        {
+          "annee": 1977,
+          "nom": "Lina Wertmüller",
+          "film": "Seven Beauties",
+          "gagnante": false
+        }
+      ]
+    },
+    {
+      "decennie": "1980s",
+      "total_nominations": 50,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0,
+      "realisatrices": []
+    },
+    {
+      "decennie": "1990s",
+      "total_nominations": 50,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 2.0,
+      "realisatrices": [
+        {
+          "annee": 1994,
+          "nom": "Jane Campion",
+          "film": "The Piano",
+          "gagnante": false
+        }
+      ]
+    },
+    {
+      "decennie": "2000s",
+      "total_nominations": 50,
+      "nominations_femmes": 2,
+      "victoires_femmes": 1,
+      "pourcentage_femmes": 4.0,
+      "realisatrices": [
+        {
+          "annee": 2004,
+          "nom": "Sofia Coppola",
+          "film": "Lost in Translation",
+          "gagnante": false
+        },
+        {
+          "annee": 2010,
+          "nom": "Kathryn Bigelow",
+          "film": "The Hurt Locker",
+          "gagnante": true
+        }
+      ]
+    },
+    {
+      "decennie": "2010s",
+      "total_nominations": 50,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 2.0,
+      "realisatrices": [
+        {
+          "annee": 2018,
+          "nom": "Greta Gerwig",
+          "film": "Lady Bird",
+          "gagnante": false
+        }
+      ]
+    },
+    {
+      "decennie": "2020s",
+      "total_nominations": 30,
+      "nominations_femmes": 6,
+      "victoires_femmes": 2,
+      "pourcentage_femmes": 20.0,
+      "realisatrices": [
+        {
+          "annee": 2021,
+          "nom": "Chloé Zhao",
+          "film": "Nomadland",
+          "gagnante": true
+        },
+        {
+          "annee": 2021,
+          "nom": "Emerald Fennell",
+          "film": "Promising Young Woman",
+          "gagnante": false
+        },
+        {
+          "annee": 2022,
+          "nom": "Jane Campion",
+          "film": "The Power of the Dog",
+          "gagnante": true
+        },
+        {
+          "annee": 2024,
+          "nom": "Justine Triet",
+          "film": "Anatomy of a Fall",
+          "gagnante": false
+        },
+        {
+          "annee": 2025,
+          "nom": "Coralie Fargeat",
+          "film": "The Substance",
+          "gagnante": false
+        },
+        {
+          "annee": 2026,
+          "nom": "Chloé Zhao",
+          "film": "Hamnet",
+          "gagnante": false
+        }
+      ]
+    }
+  ],
+  "par_annee": [
+    {
+      "annee_ceremonie": 1928,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1929,
+      "total_nominations": 7,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1930,
+      "total_nominations": 6,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1931,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 1932,
+      "total_nominations": 3,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1933,
+      "total_nominations": 3,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 33.3
+    },
+    {
+      "annee_ceremonie": 1935,
+      "total_nominations": 3,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1936,
+      "total_nominations": 4,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1937,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1938,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1939,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1940,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1941,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1942,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1943,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1944,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1945,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1946,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1947,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1948,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1949,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1950,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1951,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1952,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1953,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1954,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1955,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1956,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1957,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1958,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1959,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1960,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1961,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1962,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1963,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1964,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1965,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1966,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1967,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1968,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1969,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1970,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1971,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1972,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1973,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1974,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1975,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1976,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1977,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 1978,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1979,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1980,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1981,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1982,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1983,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1984,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1985,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1986,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1987,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1988,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1989,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1990,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1991,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1992,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1993,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1994,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 1995,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1996,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1997,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1998,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 1999,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2000,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2001,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2002,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2003,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2004,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 2005,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2006,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2007,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2008,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2009,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2010,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 1,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 2011,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2012,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2013,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2014,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2015,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2016,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2017,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2018,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 2019,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2020,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2021,
+      "total_nominations": 5,
+      "nominations_femmes": 2,
+      "victoires_femmes": 1,
+      "pourcentage_femmes": 40.0
+    },
+    {
+      "annee_ceremonie": 2022,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 1,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 2023,
+      "total_nominations": 5,
+      "nominations_femmes": 0,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 0.0
+    },
+    {
+      "annee_ceremonie": 2024,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 2025,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    },
+    {
+      "annee_ceremonie": 2026,
+      "total_nominations": 5,
+      "nominations_femmes": 1,
+      "victoires_femmes": 0,
+      "pourcentage_femmes": 20.0
+    }
+  ]
+}
