@@ -1,0 +1,345 @@
+body {
+  background-color: #faf6ee;
+}
+
+.entete {
+  background-color: #faf6ee;
+  padding: 0;
+}
+
+.entete .container-fluid {
+  padding: 0.625rem 1rem;
+}
+
+.logo,
+.logo:hover,
+.logo:focus {
+  font-family: 'Shrikhand', serif;
+  font-style: italic;
+  font-size: 2rem;
+  line-height: 1.05;
+  color: #1e1e1e;
+  padding: 0;
+  margin: 0;
+}
+
+.bouton-menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 44px;
+  height: 44px;
+  padding: 11px 8px;
+  border: none;
+}
+
+.barre {
+  display: block;
+  height: 4px;
+  background-color: #8c9a32;
+  border-radius: 1px;
+}
+
+.entete .lien-menu,
+.entete .lien-menu:hover,
+.entete .lien-menu:focus {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 1rem;
+  line-height: 1.3125;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #8c9a32;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.entete .lien-menu:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 1200px) {
+  .entete {
+    min-height: 5.25rem;
+  }
+
+  .entete .container-fluid {
+    padding: 0 4.375rem;
+  }
+
+  .logo,
+  .logo:hover,
+  .logo:focus {
+    font-size: 2.5rem;
+  }
+
+  .entete .navbar-nav {
+    gap: 2.25rem;
+  }
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px 20px 16px;
+}
+
+.titre-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 92px;
+  margin: 0;
+  font-family: 'Shrikhand', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 2.25rem;
+  line-height: 1.4;
+  text-align: center;
+  color: #000;
+}
+
+.collage {
+  position: relative;
+  width: 361px;
+  height: 250px;
+  flex-shrink: 0;
+}
+
+.carte {
+  position: absolute;
+  width: 100px;
+  height: 105px;
+  margin: 0;
+  padding: 6px 5px 19px 5px;
+}
+
+.carte img {
+  display: block;
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+}
+
+.carte-2014 img,
+.carte-1929 img,
+.carte-2020 img {
+  object-position: center top;
+}
+
+.carte figcaption {
+  position: absolute;
+  right: 5px;
+  bottom: 2px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 400;
+  font-size: 0.9375rem;
+  line-height: 1;
+  color: #000;
+}
+
+.carte-2014 {
+  background-color: #f7c73e;
+  left: 247px;
+  top: 17.5px;
+  transform: rotate(12deg);
+}
+
+.carte-1998 {
+  background-color: #72b5da;
+  left: 169px;
+  top: 10.5px;
+  transform: rotate(-7deg);
+}
+
+.carte-1973 {
+  background-color: #eab7b3;
+  left: 89px;
+  top: 14.5px;
+  transform: rotate(6deg);
+}
+
+.carte-1929 {
+  background-color: #8c9a32;
+  left: 12px;
+  top: 13.5px;
+  transform: rotate(-12deg);
+}
+
+.carte-2026 {
+  background-color: #eab7b3;
+  left: 208px;
+  top: 109.5px;
+  transform: rotate(-9deg);
+}
+
+.carte-2020 {
+  background-color: #f7c73e;
+  left: 33px;
+  top: 112.5px;
+  transform: rotate(11deg);
+}
+
+.carte-2024 {
+  background-color: #e3a059;
+  left: 122px;
+  top: 128.5px;
+  transform: rotate(-5deg);
+}
+
+.bloc-texte {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.texte-hero {
+  margin: 0;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-align: center;
+  color: #000;
+}
+
+.bouton-decouvrir,
+.bouton-decouvrir:hover,
+.bouton-decouvrir:focus {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 250px;
+  height: 44px;
+  background-color: #72b5da;
+  border-radius: 20px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 400;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  color: #1e1e1e;
+}
+
+.bouton-decouvrir:hover {
+  text-decoration: underline;
+}
+
+.bouton-decouvrir::before,
+.bouton-decouvrir::after {
+  content: '↓';
+}
+
+@media (min-width: 1300px) {
+  .hero {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    align-content: center;
+    justify-content: center;
+    column-gap: 4.75rem;
+    row-gap: 1.375rem;
+    height: 34.375rem;
+    padding: 3.9375rem 2.5rem;
+  }
+
+  .titre-hero {
+    order: 1;
+    display: block;
+    width: 30rem;
+    height: auto;
+    font-size: 4rem;
+    line-height: 1.125;
+    text-align: left;
+    color: #1e1e1e;
+  }
+
+  .bloc-texte {
+    order: 2;
+    align-items: flex-start;
+    width: 27rem;
+  }
+
+  .texte-hero {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    text-align: left;
+    color: #1e1e1e;
+  }
+
+  .bouton-decouvrir {
+    display: none;
+  }
+
+  .collage {
+    order: 3;
+    width: 41.25rem;
+    height: 26.5rem;
+  }
+
+  .carte {
+    width: 10.1875rem;
+    height: 10.6875rem;
+    padding: 0.625rem 0.5rem 1.9375rem 0.5rem;
+  }
+
+  .carte img {
+    height: 8.125rem;
+  }
+
+  .carte figcaption {
+    right: 0.5rem;
+    bottom: 0.1875rem;
+    font-size: 1.5rem;
+  }
+
+  .carte-2014 {
+    left: 28.975rem;
+    top: 1.606rem;
+    transform: rotate(9deg);
+  }
+
+  .carte-1998 {
+    left: 20.863rem;
+    top: 2.4rem;
+  }
+
+  .carte-1973 {
+    left: 10.475rem;
+    top: 2.694rem;
+  }
+
+  .carte-1929 {
+    left: 1.938rem;
+    top: 2.325rem;
+  }
+
+  .carte-2026 {
+    left: 26.275rem;
+    top: 13.263rem;
+  }
+
+  .carte-2020 {
+    left: 4.488rem;
+    top: 12.944rem;
+  }
+
+  .carte-2024 {
+    left: 15.756rem;
+    top: 13.538rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  html {
+    font-size: 112.5%;
+  }
+}
+
+@media (min-width: 1800px) {
+  html {
+    font-size: 125%;
+  }
+}
