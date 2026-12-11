@@ -8,7 +8,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700&family=Shrikhand&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=Shrikhand&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -90,9 +90,69 @@
 
     </section>
 
+    <section class="introduction">
+        <div class="container-fluid contenu-introduction mx-auto">
+            <div class="row align-items-center">
+                <div class="col-xl-6 px-xl-4">
+                    <h2 class="titre-introduction">La recette spéciale des oscars ?</h2>
+                </div>
+                <div class="col-xl-6 px-xl-4">
+                    <p class="texte-introduction">Genre, durée, nationalité ou parité : derrière les paillettes
+                        d'Hollywood, les statistiques racontent une tout autre histoire. Découvrez près d'un siècle de
+                        palmarès décrypté.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <div class="zone-bandeau">
 
+        <svg class="bandeau-courbe" viewBox="0 -18 393 49">
+            <path id="courbe-bandeau" class="fond-courbe"
+                d="M -200 13 L -80 13 C -50 13 -30 12.5 0 10 C 0 10 119.7 0.2 196.5 0 C 273.3 -0.2 393 9 393 9 C 423 11.5 443 12 473 12 L 600 12" />
+            <text class="texte-courbe" textLength="1680" dominant-baseline="central">
+                <textPath href="#courbe-bandeau">
+                    ★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★&#160;&#160;&#160;&#160;&#160;&#160;
+                    ★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★&#160;&#160;&#160;&#160;&#160;&#160;
+                    ★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★&#160;&#160;&#160;&#160;&#160;&#160;
+                    <animate attributeName="startOffset" from="0" to="-560" dur="30s" repeatCount="indefinite" />
+                </textPath>
+            </text>
+        </svg>
+
+        <div class="bandeau">
+            <div class="piste">
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+                <span>★ RETRAÇONS 98 ANS DE CINÉMA GRÂCE À DATASCAR ★</span>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="genres" id="evolution-des-genres">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-xl-5">
+                    <h2 class="titre-genres">01 - Évolution des genres</h2>
+                    <p class="texte-genres">Quels genres de films gagnent le plus aux Oscars ? Le drame est présent à
+                        chaque décennie et reste le genre le plus récompensé. La comédie et la romance sont fortes dans
+                        les années 30 à 50, puis l'histoire prend de la place à partir des années 80. L'action, elle,
+                        reste très rare.</p>
+                </div>
+                <div class="col-xl-7">
+                    <div class="zone-graphique-1" id="zone-graphique-1"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 
 </html>
