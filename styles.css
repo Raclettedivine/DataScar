@@ -1,5 +1,5 @@
 /* ==================== COULEURS ==================== */
- 
+
 :root {
     --creme: #faf6ee;
     --noir-texte: #1e1e1e;
@@ -11,25 +11,25 @@
     --orange: #e3a059;
     --ombre: #00000030;
 }
- 
+
 /* ==================== GENERAL ==================== */
- 
+
 body {
     background-color: var(--creme);
     color: var(--noir-texte);
 }
- 
+
 /* ==================== HEADER ==================== */
- 
+
 .entete {
     background-color: var(--creme);
     padding: 0;
 }
- 
+
 .entete .container-fluid {
     padding: 0.625rem 1rem;
 }
- 
+
 .logo,
 .logo:hover,
 .logo:focus {
@@ -41,7 +41,7 @@ body {
     padding: 0;
     margin: 0;
 }
- 
+
 .bouton-menu {
     display: flex;
     flex-direction: column;
@@ -51,14 +51,14 @@ body {
     padding: 11px 8px;
     border: none;
 }
- 
+
 .barre {
     display: block;
     height: 4px;
     background-color: var(--vert);
     border-radius: 1px;
 }
- 
+
 .entete .lien-menu,
 .entete .lien-menu:hover,
 .entete .lien-menu:focus {
@@ -71,40 +71,40 @@ body {
     padding-left: 0;
     padding-right: 0;
 }
- 
+
 .entete .lien-menu:hover {
     text-decoration: underline;
 }
- 
+
 @media (min-width: 1200px) {
     .entete {
         min-height: 5.25rem;
     }
- 
+
     .entete .container-fluid {
         padding: 0 4.375rem;
     }
- 
+
     .logo,
     .logo:hover,
     .logo:focus {
         font-size: 2.5rem;
     }
- 
+
     .entete .navbar-nav {
         gap: 2.25rem;
     }
 }
- 
+
 /* ==================== HERO ==================== */
- 
+
 .hero {
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 24px 16px 20px 16px;
 }
- 
+
 .titre-hero {
     display: flex;
     align-items: center;
@@ -119,14 +119,14 @@ body {
     line-height: 1.4;
     text-align: center;
 }
- 
+
 .collage {
     position: relative;
     width: 361px;
     height: 250px;
     flex-shrink: 0;
 }
- 
+
 .carte {
     position: absolute;
     width: 100px;
@@ -134,20 +134,20 @@ body {
     margin: 0;
     padding: 6px 5px 19px 5px;
 }
- 
+
 .carte img {
     display: block;
     width: 100%;
     height: 80px;
     object-fit: cover;
 }
- 
+
 .carte-2014 img,
 .carte-1929 img,
 .carte-2020 img {
     object-position: center top;
 }
- 
+
 .carte figcaption {
     position: absolute;
     right: 5px;
@@ -157,56 +157,56 @@ body {
     font-size: 0.9375rem;
     line-height: 1;
 }
- 
+
 .carte-2014 {
     background-color: var(--jaune);
     left: 247px;
     top: 17.5px;
     transform: rotate(12deg);
 }
- 
+
 .carte-1998 {
     background-color: var(--bleu);
     left: 169px;
     top: 10.5px;
     transform: rotate(-7deg);
 }
- 
+
 .carte-1973 {
     background-color: var(--rose);
     left: 89px;
     top: 14.5px;
     transform: rotate(6deg);
 }
- 
+
 .carte-1929 {
     background-color: var(--vert);
     left: 12px;
     top: 13.5px;
     transform: rotate(-12deg);
 }
- 
+
 .carte-2026 {
     background-color: var(--rose);
     left: 208px;
     top: 109.5px;
     transform: rotate(-9deg);
 }
- 
+
 .carte-2020 {
     background-color: var(--jaune);
     left: 33px;
     top: 112.5px;
     transform: rotate(11deg);
 }
- 
+
 .carte-2024 {
     background-color: var(--orange);
     left: 122px;
     top: 128.5px;
     transform: rotate(-5deg);
 }
- 
+
 .bloc-texte {
     display: flex;
     flex-direction: column;
@@ -214,7 +214,7 @@ body {
     gap: 10px;
     width: 100%;
 }
- 
+
 .texte-hero {
     margin: 0;
     font-family: 'Bricolage Grotesque', sans-serif;
@@ -223,7 +223,7 @@ body {
     line-height: 1.2;
     text-align: center;
 }
- 
+
 .bouton-decouvrir,
 .bouton-decouvrir:hover,
 .bouton-decouvrir:focus {
@@ -241,16 +241,16 @@ body {
     text-decoration: none;
     color: var(--noir-texte);
 }
- 
+
 .bouton-decouvrir:hover {
     text-decoration: underline;
 }
- 
+
 .bouton-decouvrir::before,
 .bouton-decouvrir::after {
     content: '↓';
 }
- 
+
 @media (min-width: 1300px) {
     .hero {
         flex-wrap: wrap;
@@ -262,7 +262,7 @@ body {
         height: 34.375rem;
         padding: 3.9375rem 2.5rem;
     }
- 
+
     .titre-hero {
         order: 1;
         display: block;
@@ -272,84 +272,84 @@ body {
         line-height: 1.125;
         text-align: left;
     }
- 
+
     .bloc-texte {
         order: 2;
         align-items: flex-start;
         width: 27rem;
     }
- 
+
     .texte-hero {
         font-size: 1.25rem;
         line-height: 1.4;
         text-align: left;
     }
- 
+
     .bouton-decouvrir {
         display: none;
     }
- 
+
     .collage {
         order: 3;
         width: 41.25rem;
         height: 26.5rem;
     }
- 
+
     .carte {
         width: 10.1875rem;
         height: 10.6875rem;
         padding: 0.625rem 0.5rem 1.9375rem 0.5rem;
     }
- 
+
     .carte img {
         height: 8.125rem;
     }
- 
+
     .carte figcaption {
         right: 0.5rem;
         bottom: 0.1875rem;
         font-size: 1.5rem;
     }
- 
+
     .carte-2014 {
         left: 28.975rem;
         top: 1.606rem;
         transform: rotate(9deg);
     }
- 
+
     .carte-1998 {
         left: 20.863rem;
         top: 2.4rem;
     }
- 
+
     .carte-1973 {
         left: 10.475rem;
         top: 2.694rem;
     }
- 
+
     .carte-1929 {
         left: 1.938rem;
         top: 2.325rem;
     }
- 
+
     .carte-2026 {
         left: 26.275rem;
         top: 13.263rem;
     }
- 
+
     .carte-2020 {
         left: 4.488rem;
         top: 12.944rem;
     }
- 
+
     .carte-2024 {
         left: 15.756rem;
         top: 13.538rem;
     }
 }
- 
+
 /* ==================== INTRODUCTION ==================== */
- 
+
 .introduction {
     display: flex;
     flex-direction: column;
@@ -359,11 +359,11 @@ body {
     color: var(--rose);
     text-align: center;
 }
- 
+
 .contenu-introduction {
     max-width: 30rem;
 }
- 
+
 .titre-introduction {
     margin: 0 0 10px 0;
     font-family: 'Shrikhand', serif;
@@ -372,7 +372,7 @@ body {
     font-size: 1.375rem;
     line-height: 1.3;
 }
- 
+
 .texte-introduction {
     margin: 0;
     font-family: 'Bricolage Grotesque', sans-serif;
@@ -380,36 +380,36 @@ body {
     font-size: 1rem;
     line-height: 1.25;
 }
- 
+
 @media (min-width: 1200px) {
     .introduction {
         min-height: 15.375rem;
         text-align: left;
     }
- 
+
     .contenu-introduction {
         max-width: 62rem;
     }
- 
+
     .titre-introduction {
         margin: 0;
         font-size: 2.25rem;
     }
- 
+
     .texte-introduction {
         font-size: 1.25rem;
         line-height: 1.45;
     }
 }
- 
+
 /* ==================== BANDEAU JAUNE ==================== */
- 
+
 .zone-bandeau {
     position: relative;
     overflow: hidden;
     background-color: var(--vert);
 }
- 
+
 .bandeau-courbe {
     position: relative;
     z-index: 1;
@@ -418,7 +418,7 @@ body {
     height: 49px;
     overflow: visible;
 }
- 
+
 .zone-bandeau::after {
     content: '';
     position: absolute;
@@ -428,13 +428,13 @@ body {
     height: 50%;
     background-color: var(--rose);
 }
- 
+
 .fond-courbe {
     fill: none;
     stroke: var(--jaune);
     stroke-width: 36;
 }
- 
+
 .texte-courbe {
     fill: var(--noir-texte);
     font-family: 'Bricolage Grotesque', sans-serif;
@@ -442,16 +442,16 @@ body {
     font-size: 16px;
     text-transform: uppercase;
 }
- 
+
 .bandeau {
     display: none;
 }
- 
+
 @media (min-width: 768px) {
     .bandeau-courbe {
         display: none;
     }
- 
+
     .bandeau {
         position: relative;
         z-index: 1;
@@ -461,7 +461,7 @@ body {
         overflow: hidden;
         background-color: var(--jaune);
     }
- 
+
     .piste {
         display: flex;
         width: fit-content;
@@ -470,7 +470,7 @@ body {
         animation-timing-function: linear;
         animation-iteration-count: infinite;
     }
- 
+
     .piste span {
         padding-right: 3rem;
         white-space: nowrap;
@@ -481,31 +481,31 @@ body {
         text-transform: uppercase;
     }
 }
- 
+
 @keyframes defiler {
     0% {
         transform: translateX(0);
     }
- 
+
     100% {
         transform: translateX(-50%);
     }
 }
- 
+
 @media (prefers-reduced-motion: reduce) {
     .piste {
         animation-name: none;
     }
 }
- 
+
 /* ==================== GRAPHIQUE 1 ==================== */
- 
+
 .genres {
     padding: 30px 0 40px 0;
     background-color: var(--rose);
     text-align: center;
 }
- 
+
 .titre-genres {
     margin: 0 0 17px 0;
     font-family: 'Shrikhand', serif;
@@ -515,7 +515,7 @@ body {
     line-height: 1.3;
     text-transform: uppercase;
 }
- 
+
 .texte-genres {
     max-width: 316px;
     margin: 0 auto 17px auto;
@@ -524,7 +524,7 @@ body {
     font-size: 1rem;
     line-height: 1.25;
 }
- 
+
 .zone-graphique-1 {
     width: 100%;
     max-width: 323px;
@@ -534,44 +534,186 @@ body {
     border-radius: 15px;
     box-shadow: 0 1px 2px var(--ombre), 0 3px 8px var(--ombre);
 }
- 
+
 @media (min-width: 1200px) {
     .genres {
         padding: 2.125rem 2.5rem;
         text-align: left;
     }
- 
+
     .titre-genres {
         max-width: 29.4375rem;
         margin: 0 auto 1rem auto;
         font-size: 2.25rem;
         text-transform: none;
     }
- 
+
     .texte-genres {
         max-width: 29.4375rem;
         margin: 0 auto;
         font-size: 1.1875rem;
         line-height: 1.42;
     }
- 
+
     .zone-graphique-1 {
         max-width: 51.5rem;
         height: 31.8125rem;
     }
 }
- 
+
 /* ==================== GRANDS ECRANS ==================== */
- 
+
 @media (min-width: 1600px) {
     html {
         font-size: 112.5%;
     }
 }
- 
+
 @media (min-width: 1800px) {
     html {
         font-size: 125%;
     }
 }
- 
+
+
+/* ==================== GRAPHIQUE 2 ==================== */
+
+.origine {
+    background-color: var(--vert);
+    overflow: hidden;
+    text-align: center;
+}
+
+.zone-drapeaux-mobile {
+    position: relative;
+    width: 100%;
+    padding: 1px 0 21px 0;
+}
+
+.zone-drapeaux-mobile::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--rose);
+}
+
+.corde-mobile {
+    position: absolute;
+    top: -5.64px;
+    left: -1.43%;
+    z-index: 1;
+    width: 102.86%;
+    max-width: none;
+    height: 24.64px;
+}
+
+.drapeaux-mobile {
+    width: 100%;
+}
+
+.drapeaux-pinces-mobile {
+    position: relative;
+    top: -4px;
+    z-index: 2;
+    display: block;
+    width: 88.04%;
+    max-width: 346px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.contenu-origine {
+    max-width: 27.5rem;
+    margin: 0 auto 16px auto;
+    padding: 0 10px;
+}
+
+.titre-origine {
+    margin: 0;
+    font-family: 'Shrikhand', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.375rem;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.colonne-gauche-origine {
+    padding: 0 10px 10px 10px;
+}
+
+.zone-graphique-2 {
+    width: 100%;
+    max-width: 341px;
+    height: 203px;
+    margin: 0 auto 16px auto;
+    background-color: var(--rose);
+    border-radius: 8px;
+    box-shadow: 0 3px 4px var(--ombre), 0 1px 1px var(--ombre);
+}
+
+.texte-origine {
+    max-width: 330px;
+    margin: 0 auto;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.2;
+}
+
+@media (min-width: 1200px) {
+    .origine {
+        text-align: left;
+    }
+
+    .colonne-droite-origine {
+        padding: 0 2.5rem 0 3.75rem;
+    }
+
+    .colonne-gauche-origine {
+        padding: 3.5625rem 2.5rem 3.5625rem 5rem;
+    }
+
+    .zone-drapeaux-pc {
+        position: relative;
+        height: 9.84375rem;
+    }
+
+    .corde-drapeaux-pc {
+        position: absolute;
+        top: 0;
+        left: 1rem;
+        width: 25.4541rem;
+        height: auto;
+    }
+
+    .contenu-origine {
+        margin: 0;
+        padding: 0;
+    }
+
+    .titre-origine {
+        margin: 0 0 1rem 0;
+        font-size: 2.25rem;
+        line-height: 1.25;
+        text-transform: none;
+    }
+
+    .texte-origine {
+        max-width: 27.5rem;
+        margin: 0;
+        font-size: 1.1875rem;
+        line-height: 1.42;
+    }
+
+    .zone-graphique-2 {
+        max-width: 45.5rem;
+        height: 26.5rem;
+        margin: 0;
+        border-radius: 1rem;
+    }
+}

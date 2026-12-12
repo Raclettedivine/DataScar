@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     let genres = ["action", "histoire", "comedie", "romance", "drame"];
     let infobulle = document.querySelector("#infobulle");
     let titre = document.querySelector("#infobulle-titre");
@@ -20,33 +20,33 @@ document.addEventListener("DOMContentLoaded", function() {
 
     function activerLegende(genre) {
         let elements = document.querySelectorAll(".legende-" + genre);
-        elements.forEach(function(element) {
-            element.addEventListener("click", function() {
+        elements.forEach(function (element) {
+            element.addEventListener("click", function () {
                 basculerGenre(genre);
             });
         });
     }
 
-    genres.forEach(function(genre) {
+    genres.forEach(function (genre) {
         activerLegende(genre);
     });
 
     let points = document.querySelectorAll(".point");
 
-    points.forEach(function(point) {
-        point.addEventListener("mouseenter", function() {
+    points.forEach(function (point) {
+        point.addEventListener("mouseenter", function () {
             titre.innerHTML = point.dataset["decennie"];
             pastille.style.backgroundColor = point.getAttribute("fill");
             texte.innerHTML = point.dataset["genre"] + " : " + point.dataset["valeur"];
             infobulle.classList.remove("cache");
         });
 
-        point.addEventListener("mousemove", function(event) {
+        point.addEventListener("mousemove", function (event) {
             infobulle.style.left = (event.pageX + 15) + "px";
             infobulle.style.top = (event.pageY + 15) + "px";
         });
 
-        point.addEventListener("mouseleave", function() {
+        point.addEventListener("mouseleave", function () {
             infobulle.classList.add("cache");
         });
     });
