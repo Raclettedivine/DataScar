@@ -8,62 +8,126 @@ document.addEventListener("DOMContentLoaded", function () {
     prepareMenuBurger();
     // si la page contient le carrousel "carrousel-retenir"
     if (document.querySelector("#carrousel-retenir") != null) {
-        // lance la fonction du carrousel
-        prepareCarrouselRetenir();
+        // prépare le carrousel "À retenir" (il n'a pas de fiche, donc on met null)
+        prepareCarrousel("#carrousel-retenir", "#fleche-precedent", "#fleche-suivant", "#compteur-retenir", null);
+    }
+    // si la page contient la carte "zone-carte"
+    if (document.querySelector("#zone-carte") != null) {
+        // prépare la carte pour ordinateur
+        prepareCarte();
+        // crée une variable "fiche" qui récupère la zone de la fiche mobile
+        let fiche = document.querySelector("#fiche-continent");
+        // copie dans la fiche le contenu de la première popup (Amérique du Nord)
+        fiche.innerHTML = document.querySelector("#popup-amerique-nord").innerHTML;
+        // prépare le carrousel des continents
+        prepareCarrousel("#carrousel-continents", "#continent-precedent", "#continent-suivant", "#compteur-continents", fiche);
     }
 });
 
-// Créer la fonction "prepareCarrouselRetenir"
-function prepareCarrouselRetenir() {
-    // Dans le document, trouve l'id "carrousel-retenir" (trouve la zone)
-    let carrousel = document.querySelector("#carrousel-retenir");
-    // Dans le document, trouve la class diapo-retenir dans l'id "carrousel-retenir" (trouve les textes)
-    let diapos = document.querySelectorAll("#carrousel-retenir .diapo-retenir");
-    // Dans le document, trouve l'id "fleche-precedent" (la gauche)
-    let flechePrecedent = document.querySelector("#fleche-precedent");
-    // Dans le document, trouve l'id "fleche-suivant" (la droite)
-    let flecheSuivant = document.querySelector("#fleche-suivant");
-    // Dans le document, trouve l'id "compteur-retenir" (trouve le compteur)
-    let compteur = document.querySelector("#compteur-retenir");
+// =============================================================
+//                  Carrousels
+// =============================================================
+
+// crée la fonction "prepareCarrousel" qui sert aux deux carrousels
+function prepareCarrousel(nomCarrousel, nomPrecedent, nomSuivant, nomCompteur, fiche) {
+    // récupère le carrousel
+    let carrousel = document.querySelector(nomCarrousel);
+    // récupère toutes les diapos de ce carrousel
+    let diapos = document.querySelectorAll(nomCarrousel + " .diapo-retenir");
+    // récupère le compteur
+    let compteur = document.querySelector(nomCompteur);
+    // récupère toutes les popups de la carte (pour remplir la fiche)
+    let popups = document.querySelectorAll(".popup-carte");
+    // crée une variable "numero" qui retient la diapo affichée (0 = la première)
+    let numero = 0;
 
     // écoute le clic sur la flèche de gauche
-    flechePrecedent.addEventListener("click", function () {
-        // affiche la première diapo (numéro 0)
-        afficheDiapo(carrousel, diapos, 0);
+    document.querySelector(nomPrecedent).addEventListener("click", function () {
+        // si on n'est pas sur la première diapo
+        if (numero > 0) {
+            // fait défiler jusqu'à la diapo d'avant
+            carrousel.scrollLeft = diapos[numero - 1].offsetLeft;
+        }
     });
 
     // écoute le clic sur la flèche de droite
-    flecheSuivant.addEventListener("click", function () {
-        // affiche la deuxième diapo (numéro 1)
-        afficheDiapo(carrousel, diapos, 1);
+    document.querySelector(nomSuivant).addEventListener("click", function () {
+        // si on n'est pas sur la dernière diapo
+        if (numero < diapos.length - 1) {
+            // fait défiler jusqu'à la diapo d'après
+            carrousel.scrollLeft = diapos[numero + 1].offsetLeft;
+        }
     });
 
-    // écoute le défilement du carrousel
+    // écoute le défilement du carrousel (doigt ou flèches)
     carrousel.addEventListener("scroll", function () {
-        // cherche quelle diapo est affichée en ce moment
-        let numero = trouveNumeroDiapo(carrousel, diapos);
-        // écrit le bon numéro dans le compteur (numero + 1 car on compte à partir de 0)
-        compteur.innerHTML = "0" + (numero + 1) + " / 02";
+        // mesure la largeur d'une diapo grâce à la position de la deuxième
+        let largeur = diapos[1].offsetLeft;
+        // calcule la diapo la plus visible (on ajoute une demi largeur puis on arrondit en dessous)
+        let nouveauNumero = Math.floor((carrousel.scrollLeft + largeur / 2) / largeur);
+        // si la diapo affichée a changé
+        if (nouveauNumero != numero) {
+            // retient le nouveau numéro
+            numero = nouveauNumero;
+            // écrit le compteur (numero + 1 car on compte à partir de 0)
+            compteur.innerHTML = "0" + (numero + 1) + " / 0" + diapos.length;
+            // si ce carrousel a une fiche
+            if (fiche != null) {
+                // copie dans la fiche le contenu de la popup du même continent
+                fiche.innerHTML = popups[numero].innerHTML;
+            }
+        }
     });
 }
 
-// fait défiler le carrousel jusqu'à la diapo demandée
-function afficheDiapo(carrousel, diapos, numero) {
-    // place le carrousel au début de la diapo choisie
-    carrousel.scrollLeft = diapos[numero].offsetLeft;
+// =============================================================
+//                  Carte interactive
+// =============================================================
+
+// crée la fonction "prepareCarte" qui gère les continents, le pin et les popups
+function prepareCarte() {
+    // récupère tous les continents cliquables
+    let continents = document.querySelectorAll(".continent");
+    // récupère tous les boutons pour fermer
+    let boutonsFermer = document.querySelectorAll(".popup-carte .fermer");
+
+    // pour chaque continent
+    continents.forEach(function (continent) {
+        // écoute le clic sur ce continent
+        continent.addEventListener("click", function () {
+            // ferme la popup déjà ouverte
+            fermePopup();
+            // récupère la popup dont le nom est écrit dans data-popup
+            let popup = document.querySelector("#" + continent.dataset["popup"]);
+            // récupère le pin
+            let marqueur = document.querySelector("#marqueur");
+            // affiche la popup
+            popup.classList.add("show");
+            // place le pin en largeur grâce au data-x
+            marqueur.style.left = popup.dataset["x"] + "%";
+            // place le pin en hauteur grâce au data-y
+            marqueur.style.top = popup.dataset["y"] + "%";
+            // affiche le pin
+            marqueur.classList.add("visible");
+        });
+    });
+
+    // pour chaque bouton pour fermer
+    boutonsFermer.forEach(function (bouton) {
+        // écoute le clic et lance la fonction "fermePopup"
+        bouton.addEventListener("click", fermePopup);
+    });
 }
 
-// renvoie le numéro de la diapo visible
-function trouveNumeroDiapo(carrousel, diapos) {
-    // si on a défilé de plus de la moitié vers la deuxième diapo
-    if (carrousel.scrollLeft >= diapos[1].offsetLeft / 2) {
-        // renvoi 1 (ce qui passe a la deuxième diapo)
-        return 1;
-        // sinon
-    } else {
-        // renvoi 0 (ce qui reste a la pemiere diapo)
-        return 0;
-    }
+// crée la fonction "fermePopup" qui cache la popup et le pin
+function fermePopup() {
+    // pour chaque popup
+    document.querySelectorAll(".popup-carte").forEach(function (popup) {
+        // enlève la classe "show" pour la cacher
+        popup.classList.remove("show");
+    });
+    // cache le pin
+    document.querySelector("#marqueur").classList.remove("visible");
 }
 
 // =============================================================

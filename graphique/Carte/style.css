@@ -1,0 +1,260 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1e1e1e;
+  font-family: 'Poppins', sans-serif;
+}
+
+.cadre-carte {
+  position: relative;
+  overflow: hidden;
+  max-width: 728px;
+  margin: 0 auto;
+  background-color: #f8efe4;
+  border: 1px solid #d3c8bc;
+  border-radius: 18px;
+  box-shadow: 0 3px 8px #00000030, 0 1px 2px #00000030;
+}
+
+.defilement {
+  overflow-x: auto;
+}
+
+.carte {
+  position: relative;
+  min-width: 650px;
+}
+
+svg {
+  display: block;
+  width: 100%;
+}
+
+.ocean {
+  fill: #e4eef9;
+  stroke: #c5d3e3;
+}
+
+.vagues {
+  fill: none;
+  stroke: #b8c7d9;
+  stroke-width: 0.85;
+}
+
+.continent,
+.continent path {
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.continent:hover,
+.continent:focus {
+  opacity: 0.7;
+}
+
+.marqueur {
+  display: none;
+  position: absolute;
+  width: 5.85%;
+  transform: translate(-57%, -95%);
+}
+
+.marqueur.visible {
+  display: block;
+}
+
+.popup {
+  display: flex;
+  flex-direction: column;
+  transition: none;
+  margin: 10px;
+  overflow: hidden;
+  background-color: #faf6ee;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px #00000030, 0 1px 2px #00000030;
+}
+
+.bandeau {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: space-between;
+  align-items: center;
+  height: 38px;
+  padding: 10px;
+}
+
+.bandeau h2 {
+  margin: 0;
+  font-family: 'Shrikhand', serif;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.bandeau-amerique-nord {
+  background-color: #eab7b3;
+}
+
+.bandeau-amerique-sud {
+  background-color: #8c9a32;
+}
+
+.bandeau-europe {
+  background-color: #c7b0e8;
+}
+
+.bandeau-afrique {
+  background-color: #f7c73e;
+}
+
+.bandeau-asie {
+  background-color: #e3a059;
+}
+
+.bandeau-oceanie {
+  background-color: #72b5da;
+}
+
+.fermer {
+  color: #1e1e1e;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+.liste {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.classement {
+  width: 100%;
+  text-align: center;
+}
+
+.classement th {
+  height: 36px;
+  font-size: 0.6rem;
+  font-weight: 500;
+  line-height: 12px;
+  border-bottom: 1px solid #e9e0ca;
+}
+
+.classement td {
+  height: 25px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-bottom: 1px solid #e9e0ca;
+}
+
+.classement tr:last-child td {
+  border-bottom: none;
+}
+
+.classement th:nth-child(1),
+.classement td:nth-child(1) {
+  width: 23px;
+}
+
+.classement th:nth-child(2),
+.classement td:nth-child(2) {
+  padding-left: 4px;
+  text-align: left;
+}
+
+.classement th:nth-child(3),
+.classement td:nth-child(3) {
+  width: 43px;
+}
+
+.classement th:nth-child(4),
+.classement td:nth-child(4) {
+  width: 47px;
+}
+
+.classement th:nth-child(5),
+.classement td:nth-child(5) {
+  width: 52px;
+}
+
+.classement td:nth-child(1) {
+  color: #74777a;
+}
+
+.classement tr:nth-child(2) td:nth-child(1) {
+  color: #926a14;
+}
+
+.zoom {
+  display: block;
+  max-width: 100%;
+  max-height: 220px;
+  margin: 0 auto;
+}
+
+.barre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 12px 0;
+}
+
+.fleche {
+  padding: 4px 12px;
+  color: #1e1e1e;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+}
+
+.compteur {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.fiche {
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #faf6ee;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px #00000030, 0 1px 2px #00000030;
+}
+
+.fiche .liste {
+  max-height: 320px;
+}
+
+@media screen and (min-width: 992px) {
+  .carte {
+    min-width: auto;
+  }
+
+  .popup {
+    position: absolute;
+    top: 13.8%;
+    width: 311px;
+    max-height: 76.4%;
+    margin: 0;
+  }
+
+  .popup[data-place="gauche"] {
+    left: 20%;
+  }
+
+  .popup[data-place="nord"] {
+    left: 30%;
+  }
+
+  .popup[data-place="sud"] {
+    left: 40%;
+  }
+
+  .popup[data-place="droite"] {
+    left: 55%;
+  }
+}

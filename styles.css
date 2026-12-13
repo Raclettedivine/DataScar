@@ -11,6 +11,15 @@
     --orange: #e3a059;
     --ombre: #00000030;
     --ombre-legere: #00000021;
+    --ocean: #e4eef9;
+    --ocean-bord: #c5d3e3;
+    --ocean-vagues: #b8c7d9;
+    --lilas: #c7b0e8;
+    --beige: #f8efe4;
+    --beige-bord: #d3c8bc;
+    --ligne: #e9e0ca;
+    --gris: #74777a;
+    --dore: #926a14;
 }
 
 /* ==================== GENERAL ==================== */
@@ -834,16 +843,6 @@ body {
     padding: 0 10px 10px 10px;
 }
 
-.zone-graphique-2 {
-    width: 100%;
-    max-width: 341px;
-    height: 203px;
-    margin: 0 auto 16px auto;
-    background-color: var(--rose);
-    border-radius: 8px;
-    box-shadow: 0 3px 4px var(--ombre), 0 1px 1px var(--ombre);
-}
-
 .texte-origine {
     max-width: 330px;
     margin: 0 auto;
@@ -897,13 +896,213 @@ body {
         font-size: 1.1875rem;
         line-height: 1.42;
     }
+}
 
-    .zone-graphique-2 {
-        max-width: 45.5rem;
-        height: 26.5rem;
-        margin: 0;
-        border-radius: 1rem;
-    }
+/* carte interactive */
+
+.image-continent {
+    display: block;
+    width: 100%;
+    height: 203px;
+    object-fit: contain;
+}
+
+.fiche-continent,
+.popup-carte {
+    overflow: hidden;
+    background-color: var(--creme);
+    border-radius: 15px;
+    box-shadow: 0 3px 8px var(--ombre), 0 1px 2px var(--ombre);
+    font-family: 'Bricolage Grotesque', sans-serif;
+    text-align: center;
+}
+
+.fiche-continent {
+    max-width: 330px;
+    margin: 0 auto 16px auto;
+}
+
+.fiche-continent .fermer {
+    display: none;
+}
+
+.fiche-continent .liste-pays {
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.bandeau-popup {
+    display: flex;
+    flex-shrink: 0;
+    justify-content: space-between;
+    align-items: center;
+    height: 38px;
+    padding: 10px;
+}
+
+.bandeau-popup h3 {
+    margin: 0;
+    font-family: 'Shrikhand', serif;
+    font-style: italic;
+    font-size: 1rem;
+}
+
+.bandeau-amerique-nord {
+    background-color: var(--rose);
+}
+
+.bandeau-amerique-sud {
+    background-color: var(--vert);
+}
+
+.bandeau-europe {
+    background-color: var(--lilas);
+}
+
+.bandeau-afrique {
+    background-color: var(--jaune);
+}
+
+.bandeau-asie {
+    background-color: var(--orange);
+}
+
+.bandeau-oceanie {
+    background-color: var(--bleu);
+}
+
+.fermer {
+    padding: 0 6px;
+    font-size: 1.25rem;
+    color: var(--noir-texte);
+    background-color: transparent;
+    border: none;
+}
+
+.classement {
+    width: 100%;
+}
+
+.classement th {
+    height: 36px;
+    font-size: 0.6rem;
+    font-weight: 500;
+    line-height: 12px;
+    border-bottom: 1px solid var(--ligne);
+}
+
+.classement td {
+    height: 25px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--ligne);
+}
+
+.classement th:nth-child(2),
+.classement td:nth-child(2) {
+    padding-left: 4px;
+    text-align: left;
+}
+
+.classement td:nth-child(1) {
+    width: 23px;
+    color: var(--gris);
+}
+
+.classement tr:nth-child(2) td:nth-child(1) {
+    color: var(--dore);
+}
+
+.cadre-carte {
+    position: relative;
+    overflow: hidden;
+    max-width: 45.5rem;
+    margin: 0 auto;
+    background-color: var(--beige);
+    border: 1px solid var(--beige-bord);
+    border-radius: 1rem;
+    box-shadow: 0 3px 8px var(--ombre), 0 1px 2px var(--ombre);
+}
+
+.fond-carte {
+    position: relative;
+}
+
+.fond-carte svg {
+    display: block;
+    width: 100%;
+}
+
+.ocean {
+    fill: var(--ocean);
+    stroke: var(--ocean-bord);
+}
+
+.vagues {
+    fill: none;
+    stroke: var(--ocean-vagues);
+    stroke-width: 0.85;
+}
+
+.continent,
+.continent:focus,
+.continent:active {
+    outline: none;
+    box-shadow: none;
+    background-color: transparent;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.continent:hover {
+    opacity: 0.7;
+}
+
+.continent:focus-visible path {
+    stroke: var(--noir-texte);
+    stroke-width: 2px;
+}
+
+.marqueur {
+    display: none;
+    position: absolute;
+    z-index: 2;
+    width: 5.85%;
+    height: auto;
+    transform: translate(-57%, -95%);
+}
+
+.marqueur.visible {
+    display: block;
+}
+
+.popup-carte {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 13.8%;
+    width: 44%;
+    max-height: 76.4%;
+}
+
+.popup-carte .liste-pays {
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.popup-carte[data-place="gauche"] {
+    left: 20%;
+}
+
+.popup-carte[data-place="nord"] {
+    left: 30%;
+}
+
+.popup-carte[data-place="sud"] {
+    left: 40%;
+}
+
+.popup-carte[data-place="droite"] {
+    left: 55%;
 }
 
 /* ==================== GRAPHIQUE 3 ==================== */
@@ -1069,6 +1268,10 @@ body {
     font-size: 0.625rem;
     line-height: 1.25;
     color: var(--vert);
+}
+
+.origine .compteur-retenir {
+    color: var(--rose);
 }
 
 @media (prefers-reduced-motion: reduce) {
