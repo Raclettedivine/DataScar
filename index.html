@@ -8,37 +8,69 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=Shrikhand&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Shrikhand&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
+    <div class="voile" id="voile-menu"></div>
+
     <header>
         <nav class="navbar navbar-expand-xl entete">
             <div class="container-fluid">
                 <a class="navbar-brand logo" href="index.html">DataScar</a>
 
-                <button class="navbar-toggler bouton-menu" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false"
-                    aria-label="Ouvrir le menu">
-                    <span class="barre"></span>
-                    <span class="barre"></span>
-                    <span class="barre"></span>
+                <button class="navbar-toggler bouton-menu" type="button" aria-controls="menuPrincipal"
+                    aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="barre barre-haut"></span>
+                    <span class="barre barre-milieu"></span>
+                    <span class="barre barre-bas"></span>
                 </button>
 
                 <div class="collapse navbar-collapse" id="menuPrincipal">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
-                            <a class="nav-link fw-bold lien-menu" href="#evolution-des-genres">Évolution des genres</a>
+                            <a class="nav-link lien-menu lien-actif" href="index.html">
+                                <span class="libelle-menu">Accueil</span>
+                                <img class="fleche-menu d-xl-none" src="images/fleche.svg" alt="">
+                            </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link fw-bold lien-menu" href="#origine-des-talents">Origine des talents</a>
+                            <a class="nav-link lien-menu" href="#evolution-des-genres">
+                                <span class="libelle-menu">
+                                    <span class="numero-chapitre numero-rose d-xl-none">01</span>
+                                    <span class="d-xl-none">Le genre des films</span>
+                                    <span class="d-none d-xl-inline">Évolution des genres</span>
+                                </span>
+                                <img class="fleche-menu d-xl-none" src="images/fleche.svg" alt="">
+                            </a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bold lien-menu" href="#parite-et-representation">Parité et
-                                représentation</a>
+                        <li class="nav-item element-separe">
+                            <a class="nav-link lien-menu" href="#origine-des-talents">
+                                <span class="libelle-menu">
+                                    <span class="numero-chapitre numero-vert d-xl-none">02</span>
+                                    <span>Origine des talents</span>
+                                </span>
+                                <img class="fleche-menu d-xl-none" src="images/fleche.svg" alt="">
+                            </a>
+                        </li>
+                        <li class="nav-item element-separe">
+                            <a class="nav-link lien-menu" href="#parite-et-representation">
+                                <span class="libelle-menu">
+                                    <span class="numero-chapitre numero-bleu d-xl-none">03</span>
+                                    <span class="d-xl-none">Féminité & cinéma</span>
+                                    <span class="d-none d-xl-inline">Parité et représentation</span>
+                                </span>
+                                <img class="fleche-menu d-xl-none" src="images/fleche.svg" alt="">
+                            </a>
+                        </li>
+                        <li class="nav-item element-separe">
+                            <a class="nav-link lien-menu" href="#a-retenir">
+                                <span class="libelle-menu">Conclusion</span>
+                                <img class="fleche-menu d-xl-none" src="images/fleche.svg" alt="">
+                            </a>
                         </li>
                     </ul>
                 </div>
@@ -273,6 +305,8 @@
         </div>
 
     </section>
+
+
 
     <footer class="pied-de-page">
         <p class="pied-logo">DataScar</p>

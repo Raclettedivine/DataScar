@@ -29,7 +29,6 @@ body {
 
 .entete .lien-menu:active,
 .entete .lien-menu:focus {
-    background-color: transparent;
     box-shadow: none;
 }
 
@@ -44,6 +43,7 @@ body {
 /* ==================== HEADER ==================== */
 
 .entete {
+    z-index: 20;
     background-color: var(--creme);
     padding: 0;
 }
@@ -57,12 +57,14 @@ body {
 .logo:focus {
     font-family: 'Shrikhand', serif;
     font-style: italic;
-    font-size: 2rem;
+    font-size: 1.5rem;
     line-height: 1.05;
     color: var(--noir-texte);
     padding: 0;
     margin: 0;
 }
+
+/* bouton burger */
 
 .bouton-menu {
     display: flex;
@@ -98,39 +100,127 @@ body {
     height: 4px;
     background-color: var(--vert);
     border-radius: 1px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.barre-milieu {
+    transition: opacity 0.3s ease-in-out;
+}
+
+.bouton-menu.ouvert .barre-haut {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.bouton-menu.ouvert .barre-milieu {
+    opacity: 0;
+}
+
+.bouton-menu.ouvert .barre-bas {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .barre {
+        transition: none;
+    }
+}
+
+/* fond grisé et blocage du scroll */
+
+.voile {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    background-color: #1e1e1e70;
+}
+
+.menu-ouvert {
+    overflow: hidden;
+}
+
+.menu-ouvert .voile {
+    display: block;
+}
+
+/* panneau du menu (mobile) */
+
+.entete .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 1.25rem 1rem;
+    background-color: var(--creme);
+    border-top: 1px solid #ded7cb;
+    border-bottom-left-radius: 1.25rem;
+    border-bottom-right-radius: 1.25rem;
+}
+
+.element-separe {
+    border-top: 1px solid #ded7cb;
 }
 
 .entete .lien-menu,
 .entete .lien-menu:hover,
 .entete .lien-menu:focus {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 3.5rem;
+    padding: 0 0.75rem;
+    border-radius: 10px;
     font-family: 'Bricolage Grotesque', sans-serif;
-    font-size: 1rem;
-    line-height: 1.3125;
+    font-weight: 600;
+    font-size: 1.375rem;
+    line-height: 1.2;
+    color: var(--noir-texte);
+}
+
+.entete .lien-actif {
+    background-color: var(--vert);
+}
+
+.libelle-menu {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.numero-chapitre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 2rem;
+    height: 1.75rem;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.875rem;
     text-transform: uppercase;
-    white-space: nowrap;
-    color: var(--vert);
-    padding-left: 0;
-    padding-right: 0;
+    color: var(--noir-texte);
 }
 
-.entete .lien-menu:hover {
-    text-decoration: underline;
+.numero-rose {
+    background-color: var(--rose);
 }
 
-.entete .navbar-nav .lien-menu,
-.entete .navbar-nav .lien-menu:hover,
-.entete .navbar-nav .lien-menu:focus {
-    font-family: 'Bricolage Grotesque', sans-serif;
-    font-size: 1rem;
-    line-height: 1.3125;
-    text-transform: uppercase;
-    white-space: nowrap;
-    color: var(--vert);
-    padding-left: 0;
-    padding-right: 0;
+.numero-vert {
+    background-color: var(--vert);
 }
 
+.numero-bleu {
+    background-color: var(--bleu);
+}
 
+.fleche-menu {
+    width: 1.25rem;
+    height: auto;
+}
+
+/* version ordinateur */
 
 @media (min-width: 1200px) {
     .entete {
@@ -147,8 +237,49 @@ body {
         font-size: 2.5rem;
     }
 
+    .menu-ouvert {
+        overflow: visible;
+    }
+
+    .menu-ouvert .voile {
+        display: none;
+    }
+
+    .entete .navbar-collapse {
+        position: static;
+        width: auto;
+        padding: 0;
+        background-color: transparent;
+        border-top: none;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+
     .entete .navbar-nav {
         gap: 2.25rem;
+    }
+
+    .element-separe {
+        border-top: none;
+    }
+
+    .entete .navbar-nav .lien-menu,
+    .entete .navbar-nav .lien-menu:hover,
+    .entete .navbar-nav .lien-menu:focus {
+        min-height: 0;
+        padding: 0.5rem 0;
+        border-radius: 0;
+        background-color: transparent;
+        font-weight: 700;
+        font-size: 1rem;
+        line-height: 1.3125;
+        text-transform: uppercase;
+        white-space: nowrap;
+        color: var(--vert);
+    }
+
+    .entete .navbar-nav .lien-menu:hover {
+        text-decoration: underline;
     }
 }
 
@@ -1064,5 +1195,119 @@ body {
         font-weight: 700;
         font-size: 1.25rem;
         text-transform: uppercase;
+    }
+}
+
+/* ==================== MENTIONS LEGALES ==================== */
+
+.page-mentions {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.25;
+    color: var(--noir-texte);
+}
+
+.page-mentions p {
+    margin: 0;
+}
+
+.page-mentions a,
+.page-mentions a:hover,
+.page-mentions a:focus {
+    color: var(--noir-texte);
+}
+
+.page-mentions ul {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.introduction-mentions {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 12.3125rem;
+    padding: 1.25rem;
+    text-align: center;
+}
+
+.titre-mentions {
+    margin: 0 0 0.625rem 0;
+    font-family: 'Shrikhand', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.375rem;
+    line-height: 1.3;
+}
+
+.section-mentions {
+    padding: 1.25rem;
+    text-align: left;
+}
+
+.titre-section-mentions {
+    text-align: center;
+}
+
+.bloc-mentions {
+    margin: 0 0 0.625rem 0;
+}
+
+.bloc-mentions:last-child {
+    margin-bottom: 0;
+}
+
+.fond-vert {
+    background-color: var(--vert);
+}
+
+.fond-bleu {
+    background-color: var(--bleu);
+}
+
+.fond-rose {
+    background-color: var(--rose);
+}
+
+.fond-orange {
+    background-color: var(--orange);
+}
+
+.liste-espacee {
+    margin-top: 1rem;
+}
+
+.bloc-mentions>.liste-espacee:first-child {
+    margin-top: 0;
+}
+
+.liste-espacee li {
+    margin-bottom: 1rem;
+}
+
+.liste-espacee li:last-child {
+    margin-bottom: 0;
+}
+
+@media (min-width: 1200px) {
+    .introduction-mentions {
+        padding: 0 2.5rem 1.25rem 2.5rem;
+    }
+
+    .titre-mentions {
+        margin-bottom: 1.25rem;
+    }
+
+    .section-mentions {
+        padding: 1.25rem 2.5rem;
+    }
+
+    .titre-section-mentions {
+        text-align: left;
+    }
+
+    .bloc-mentions {
+        margin-bottom: 1.25rem;
     }
 }
