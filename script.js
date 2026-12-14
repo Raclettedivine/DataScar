@@ -22,6 +22,21 @@ document.addEventListener("DOMContentLoaded", function () {
         // prépare le carrousel des continents
         prepareCarrousel("#carrousel-continents", "#continent-precedent", "#continent-suivant", "#compteur-continents", fiche);
     }
+    // si la page contient le graphique des femmes
+    if (document.querySelector("#graphique-femmes") != null) {
+        // prépare l'infobulle du graphique des femmes (on donne les barres à surveiller)
+        prepareInfobulle("#graphique-femmes .barre-graphique");
+    }
+
+    // =============================================================
+    //              Graphique des genres : infobulle
+    // =============================================================
+
+    // si la page contient le graphique des genres
+    if (document.querySelector("#graphique-genres") != null) {
+        // prépare l'infobulle du graphique des genres (on donne les zones à surveiller)
+        prepareInfobulle("#graphique-genres .barre-graphique");
+    }
 });
 
 // =============================================================
@@ -128,6 +143,94 @@ function fermePopup() {
     });
     // cache le pin
     document.querySelector("#marqueur").classList.remove("visible");
+}
+
+// =============================================================
+//              Graphiques 1 et 3 : infobulle
+// =============================================================
+
+// crée la fonction "prepareInfobulle" qui affiche et ferme l'infobulle des barres
+// elle reçoit "nomBarres" : le sélecteur des barres ou des zones à surveiller
+function prepareInfobulle(nomBarres) {
+    // récupère l'infobulle
+    let infobulle = document.querySelector("#infobulle");
+    // récupère toutes les barres ou zones du graphique demandé
+    let barres = document.querySelectorAll(nomBarres);
+    // crée une variable "vientDOuvrir" qui retient si l'infobulle vient de s'ouvrir
+    let vientDOuvrir = false;
+    
+    // pour chaque barre
+    barres.forEach(function (barre) {
+        // écoute l'entrée de la souris (ou le premier appui du doigt) sur la barre
+        barre.addEventListener("mouseenter", function (event) {
+            // affiche l'infobulle avec les infos de cette barre
+            afficheInfobulle(barre, event, infobulle);
+            // retient que l'infobulle vient de s'ouvrir
+            vientDOuvrir = true;
+        });
+
+        // écoute le mouvement de la souris sur la barre
+        barre.addEventListener("mousemove", function (event) {
+            // si l'infobulle est affichée
+            if (infobulle.classList.contains("visible")) {
+                // la déplace avec la souris
+                afficheInfobulle(barre, event, infobulle);
+            }
+        });
+
+        // écoute la sortie de la souris
+        barre.addEventListener("mouseleave", function () {
+            // cache l'infobulle
+            infobulle.classList.remove("visible");
+        });
+
+        // écoute le clic (ou l'appui du doigt) sur la barre
+        barre.addEventListener("click", function (event) {
+            // si l'infobulle vient de s'ouvrir avec ce même appui
+            if (vientDOuvrir == true) {
+                // ne la ferme pas, on remet juste le repère à faux
+                vientDOuvrir = false;
+                // sinon, si l'infobulle est affichée (deuxième appui sur la même barre)
+            } else if (infobulle.classList.contains("visible")) {
+                // cache l'infobulle
+                infobulle.classList.remove("visible");
+                // sinon (elle était cachée)
+            } else {
+                // la réaffiche
+                afficheInfobulle(barre, event, infobulle);
+            }
+        });
+    });
+
+    // écoute le clic n'importe où dans la page
+    document.addEventListener("click", function (event) {
+        // si l'élément cliqué n'est pas une barre du graphique
+        if (event.target.classList.contains("barre-graphique") == false) {
+            // cache l'infobulle
+            infobulle.classList.remove("visible");
+        }
+    });
+}
+
+// crée la fonction "afficheInfobulle" qui remplit, affiche et place l'infobulle
+function afficheInfobulle(barre, event, infobulle) {
+    // écrit la décennie, le carré de couleur, la catégorie et la valeur
+    infobulle.innerHTML = "<strong>" + barre.dataset["decennie"] + "</strong><br>" +
+        '<span class="carre ' + barre.dataset["classe"] + '"></span> ' +
+        barre.dataset["categorie"] + " : " + barre.dataset["valeur"];
+    // affiche l'infobulle (il faut qu'elle soit visible pour mesurer sa largeur)
+    infobulle.classList.add("visible");
+    // place l'infobulle à droite de la souris
+    let gauche = event.clientX + 15;
+    // si l'infobulle dépasse de l'écran à droite
+    if (gauche + infobulle.offsetWidth > window.innerWidth) {
+        // la place à gauche de la souris
+        gauche = event.clientX - infobulle.offsetWidth - 15;
+    }
+    // applique la position en largeur
+    infobulle.style.left = gauche + "px";
+    // place l'infobulle en dessous de la souris
+    infobulle.style.top = (event.clientY + 15) + "px";
 }
 
 // =============================================================

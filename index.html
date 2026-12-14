@@ -170,51 +170,244 @@
     <section class="genres" id="evolution-des-genres">
         <div class="container-fluid">
             <div class="row align-items-center">
-                <div class="col-xl-5">
+                <div class="col-lg-5">
                     <h2 class="titre-genres">01 - Le genre des films</h2>
                     <p class="texte-genres">Quels genres de films gagnent le plus aux Oscars ? Le drame est présent à
                         chaque décennie et reste le genre le plus récompensé. La comédie et la romance sont fortes dans
                         les années 30 à 50, puis l'histoire prend de la place à partir des années 80. L'action, elle,
                         reste très rare.</p>
                 </div>
-                <div class="col-xl-7">
-                    <div class="zone-graphique-1" id="zone-graphique-1"></div>
+                <div class="col-lg-7">
+                    <div class="graphique-genres" id="graphique-genres">
+                        <img class="image-graphique-genres d-block d-md-none"
+                            src="./images/Graphique-genre-films-mobile.svg"
+                            alt="Graphique des genres des gagnants par décennie">
+                        <img class="image-graphique-genres d-none d-md-block" src="./images/Graphique-genre-films.svg"
+                            alt="Graphique des genres des gagnants par décennie">
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 11.17%; top: 79.87%; width: 4.98%; height: 7.27%;" data-decennie="1920s"
+                            data-categorie="Drame" data-valeur="3" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 11.17%; top: 74.86%; width: 4.98%; height: 5.01%;" data-decennie="1920s"
+                            data-categorie="Romance" data-valeur="2" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 11.17%; top: 72.35%; width: 4.98%; height: 2.51%;" data-decennie="1920s"
+                            data-categorie="Action" data-valeur="1" data-classe="carre-action"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 18.87%; top: 70.10%; width: 4.98%; height: 17.04%;" data-decennie="1930s"
+                            data-categorie="Drame" data-valeur="7" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 18.87%; top: 60.08%; width: 4.98%; height: 10.02%;" data-decennie="1930s"
+                            data-categorie="Romance" data-valeur="4" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 18.87%; top: 55.32%; width: 4.98%; height: 4.76%;" data-decennie="1930s"
+                            data-categorie="Comédie" data-valeur="2" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 18.87%; top: 50.31%; width: 4.98%; height: 5.01%;" data-decennie="1930s"
+                            data-categorie="Histoire" data-valeur="2" data-classe="carre-histoire"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 26.57%; top: 65.09%; width: 4.98%; height: 22.05%;" data-decennie="1940s"
+                            data-categorie="Drame" data-valeur="9" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 26.57%; top: 55.32%; width: 4.98%; height: 9.77%;" data-decennie="1940s"
+                            data-categorie="Romance" data-valeur="4" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 26.57%; top: 52.81%; width: 4.98%; height: 2.51%;" data-decennie="1940s"
+                            data-categorie="Comédie" data-valeur="1" data-classe="carre-comedie"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 34.42%; top: 70.10%; width: 4.98%; height: 17.04%;" data-decennie="1950s"
+                            data-categorie="Drame" data-valeur="7" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 34.42%; top: 52.81%; width: 4.98%; height: 17.29%;" data-decennie="1950s"
+                            data-categorie="Romance" data-valeur="7" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 34.42%; top: 45.55%; width: 4.98%; height: 7.27%;" data-decennie="1950s"
+                            data-categorie="Comédie" data-valeur="3" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 34.42%; top: 40.54%; width: 4.98%; height: 5.01%;" data-decennie="1950s"
+                            data-categorie="Histoire" data-valeur="2" data-classe="carre-histoire"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 34.42%; top: 38.03%; width: 4.98%; height: 2.51%;" data-decennie="1950s"
+                            data-categorie="Action" data-valeur="1" data-classe="carre-action"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 42.12%; top: 67.59%; width: 4.98%; height: 19.54%;" data-decennie="1960s"
+                            data-categorie="Drame" data-valeur="8" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 42.12%; top: 57.82%; width: 4.98%; height: 9.77%;" data-decennie="1960s"
+                            data-categorie="Romance" data-valeur="4" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 42.12%; top: 50.31%; width: 4.98%; height: 7.52%;" data-decennie="1960s"
+                            data-categorie="Comédie" data-valeur="3" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 42.12%; top: 43.04%; width: 4.98%; height: 7.27%;" data-decennie="1960s"
+                            data-categorie="Histoire" data-valeur="3" data-classe="carre-histoire"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 49.82%; top: 65.09%; width: 4.98%; height: 22.05%;" data-decennie="1970s"
+                            data-categorie="Drame" data-valeur="9" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 49.82%; top: 62.58%; width: 4.98%; height: 2.51%;" data-decennie="1970s"
+                            data-categorie="Romance" data-valeur="1" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 49.82%; top: 57.82%; width: 4.98%; height: 4.76%;" data-decennie="1970s"
+                            data-categorie="Comédie" data-valeur="2" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 49.82%; top: 55.32%; width: 4.98%; height: 2.51%;" data-decennie="1970s"
+                            data-categorie="Histoire" data-valeur="1" data-classe="carre-histoire"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 49.82%; top: 52.81%; width: 4.98%; height: 2.51%;" data-decennie="1970s"
+                            data-categorie="Action" data-valeur="1" data-classe="carre-action"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 57.52%; top: 62.58%; width: 4.98%; height: 24.55%;" data-decennie="1980s"
+                            data-categorie="Drame" data-valeur="10" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 57.52%; top: 60.08%; width: 4.98%; height: 2.51%;" data-decennie="1980s"
+                            data-categorie="Romance" data-valeur="1" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 57.52%; top: 57.82%; width: 4.98%; height: 2.25%;" data-decennie="1980s"
+                            data-categorie="Comédie" data-valeur="1" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 57.52%; top: 45.55%; width: 4.98%; height: 12.28%;" data-decennie="1980s"
+                            data-categorie="Histoire" data-valeur="5" data-classe="carre-histoire"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 57.52%; top: 43.04%; width: 4.98%; height: 2.51%;" data-decennie="1980s"
+                            data-categorie="Action" data-valeur="1" data-classe="carre-action"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 65.22%; top: 65.09%; width: 4.98%; height: 22.05%;" data-decennie="1990s"
+                            data-categorie="Drame" data-valeur="9" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 65.22%; top: 55.32%; width: 4.98%; height: 9.77%;" data-decennie="1990s"
+                            data-categorie="Romance" data-valeur="4" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 65.22%; top: 50.31%; width: 4.98%; height: 5.01%;" data-decennie="1990s"
+                            data-categorie="Comédie" data-valeur="2" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 65.22%; top: 43.04%; width: 4.98%; height: 7.27%;" data-decennie="1990s"
+                            data-categorie="Histoire" data-valeur="3" data-classe="carre-histoire"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 65.22%; top: 40.54%; width: 4.98%; height: 2.51%;" data-decennie="1990s"
+                            data-categorie="Action" data-valeur="1" data-classe="carre-action"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 73.07%; top: 67.59%; width: 4.98%; height: 19.54%;" data-decennie="2000s"
+                            data-categorie="Drame" data-valeur="8" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 73.07%; top: 62.58%; width: 4.98%; height: 5.01%;" data-decennie="2000s"
+                            data-categorie="Romance" data-valeur="2" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 73.07%; top: 60.08%; width: 4.98%; height: 2.51%;" data-decennie="2000s"
+                            data-categorie="Comédie" data-valeur="1" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 73.07%; top: 55.32%; width: 4.98%; height: 4.76%;" data-decennie="2000s"
+                            data-categorie="Action" data-valeur="2" data-classe="carre-action"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 80.77%; top: 62.58%; width: 4.98%; height: 24.55%;" data-decennie="2010s"
+                            data-categorie="Drame" data-valeur="10" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 80.77%; top: 57.82%; width: 4.98%; height: 4.76%;" data-decennie="2010s"
+                            data-categorie="Romance" data-valeur="2" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 80.77%; top: 47.80%; width: 4.98%; height: 10.02%;" data-decennie="2010s"
+                            data-categorie="Comédie" data-valeur="4" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 80.77%; top: 38.03%; width: 4.98%; height: 9.77%;" data-decennie="2010s"
+                            data-categorie="Histoire" data-valeur="4" data-classe="carre-histoire"></div>
+
+                        <div class="zone-segment barre-graphique"
+                            style="left: 88.47%; top: 77.36%; width: 4.98%; height: 9.77%;" data-decennie="2020s"
+                            data-categorie="Drame" data-valeur="4" data-classe="carre-drame"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 88.47%; top: 72.35%; width: 4.98%; height: 5.01%;" data-decennie="2020s"
+                            data-categorie="Romance" data-valeur="2" data-classe="carre-romance"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 88.47%; top: 67.59%; width: 4.98%; height: 4.76%;" data-decennie="2020s"
+                            data-categorie="Comédie" data-valeur="2" data-classe="carre-comedie"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 88.47%; top: 65.09%; width: 4.98%; height: 2.51%;" data-decennie="2020s"
+                            data-categorie="Histoire" data-valeur="1" data-classe="carre-histoire"></div>
+                        <div class="zone-segment barre-graphique"
+                            style="left: 88.47%; top: 62.58%; width: 4.98%; height: 2.51%;" data-decennie="2020s"
+                            data-categorie="Action" data-valeur="1" data-classe="carre-action"></div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <section class="origine" id="origine-des-talents">
+
         <div class="row g-0">
+            <div class="col-12 col-lg-5 offset-lg-7 colonne-droite-origine">
 
-            <div class="col-xl-5 order-xl-2 colonne-droite-origine">
-
-                <div class="zone-drapeaux-mobile w-100 d-xl-none">
-                    <img class="corde-mobile d-block d-xl-none" src="images/Corde-mobile.svg" alt="">
-                    <div class="drapeaux-mobile mx-auto">
-                        <img class="drapeaux-pinces-mobile d-block d-xl-none" src="images/Drapeau-pinces-mobile.svg"
-                            alt="Drapeaux de la Grèce, de la France et de la Corée du Sud">
-                    </div>
+                <div class="zone-drapeaux-mobile d-lg-none">
+                    <img class="corde-mobile" src="images/Corde-mobile.svg" alt="">
+                    <img class="drapeaux-pinces-mobile" src="images/Drapeau-pinces-mobile.svg"
+                        alt="Drapeaux de la Grèce, de la France et de la Corée du Sud">
                 </div>
 
-                <div class="zone-drapeaux-pc d-none d-xl-block">
+                <div class="zone-drapeaux-pc d-none d-lg-block">
                     <img class="corde-drapeaux-pc" src="images/Corde-drapeau-pinces-pc.svg"
                         alt="Drapeaux de la Grèce, de la France et de la Corée du Sud">
                 </div>
 
+            </div>
+        </div>
+
+        <div class="row g-0 align-items-center">
+
+            <div class="col-12 col-lg-5 order-1 order-lg-2 colonne-droite-origine text-center text-lg-start">
                 <div class="contenu-origine">
                     <h2 class="titre-origine">02 - Origine des talents</h2>
-                    <p class="texte-origine d-none d-xl-block">Les Oscars sont américains, mais les talents viennent du
-                        monde entier.<br>Explore la carte pour découvrir d'où viennent les nommés et les gagnants, de la
+                    <p class="texte-origine">Les Oscars sont américains, mais les talents viennent du monde
+                        entier.<br>Explore la carte pour découvrir d'où viennent les nommés et les gagnants, de la
                         Grèce à la France en passant par la Corée du Sud. Le cinéma n'a pas de frontières.</p>
                 </div>
-
             </div>
 
-            <div class="col-xl-7 order-xl-1 colonne-gauche-origine">
-                <p class="texte-origine d-xl-none mb-3">Les Oscars sont américains, mais les talents viennent du monde
-                    entier.<br>Explore la carte pour découvrir d'où viennent les nommés et les gagnants, de la Grèce à
-                    la France en passant par la Corée du Sud. Le cinéma n'a pas de frontières.</p>
+            <div class="col-12 col-lg-7 order-2 order-lg-1 colonne-gauche-origine">
+
+                <div class="d-block d-lg-none">
+                    <div class="carrousel-retenir" id="carrousel-continents">
+                        <div class="diapo-retenir">
+                            <img class="image-continent" src="./images/amerique-nord.svg" alt="Carte de l'Amérique du Nord">
+                        </div>
+                        <div class="diapo-retenir">
+                            <img class="image-continent" src="./images/amerique-sud.svg" alt="Carte de l'Amérique du Sud">
+                        </div>
+                        <div class="diapo-retenir">
+                            <img class="image-continent" src="./images/europe.svg" alt="Carte de l'Europe">
+                        </div>
+                        <div class="diapo-retenir">
+                            <img class="image-continent" src="./images/afrique.svg" alt="Carte de l'Afrique">
+                        </div>
+                        <div class="diapo-retenir">
+                            <img class="image-continent" src="./images/asie.svg" alt="Carte de l'Asie">
+                        </div>
+                        <div class="diapo-retenir">
+                            <img class="image-continent" src="./images/oceanie.svg" alt="Carte de l'Océanie">
+                        </div>
+                    </div>
+                    <div class="commandes-retenir mb-3">
+                        <button class="bouton-fleche fleche-gauche" id="continent-precedent" type="button"
+                            aria-label="Continent précédent">
+                            <img src="images/fleche.svg" alt="">
+                        </button>
+                        <p class="compteur-retenir" id="compteur-continents">01 / 06</p>
+                        <button class="bouton-fleche" id="continent-suivant" type="button" aria-label="Continent suivant">
+                            <img src="images/fleche.svg" alt="">
+                        </button>
+                    </div>
+                    <div class="fiche-continent" id="fiche-continent"></div>
+                </div>
+
                 <div class="d-none d-lg-block">
                     <div class="cadre-carte" id="zone-carte">
                         <div class="fond-carte">
@@ -239,8 +432,8 @@
                                         <title>Europe</title>
                                         <path
                                             d="M300.771 122.772C299.972 122.61 299.493 122.437 299.373 122.275C299.15 121.957 299.155 121.873 299.411 121.656C299.585 121.505 299.797 121.516 300.603 121.7C301.141 121.829 301.947 121.968 302.393 122.024C303.503 122.147 303.78 122.387 303.339 122.839C303.067 123.118 302.349 123.095 300.771 122.772ZM253.011 120.701C252.777 120.556 252.407 120.216 252.189 119.943C251.596 119.2 251.09 119.033 249.681 119.117C248.538 119.184 248.484 119.172 248.277 118.849C248.136 118.626 248.065 118.218 248.07 117.671C248.081 116.985 248.016 116.734 247.728 116.299C247.282 115.623 247.287 115.121 247.739 114.055C248.049 113.324 248.103 112.984 248.152 111.338C248.206 109.658 248.185 109.373 247.924 108.704C247.575 107.789 247.668 107.576 248.751 106.862L249.463 106.393L252.325 106.432C253.898 106.46 255.22 106.499 255.263 106.527C255.41 106.617 259.072 106.723 259.279 106.645C259.943 106.382 260.508 103.33 260.117 102.164C259.888 101.483 258.762 99.8477 258.278 99.5017C257.706 99.0832 256.792 98.6423 256.515 98.6423C256.161 98.6423 255.149 97.8722 254.97 97.4593C254.752 96.9738 255.095 96.4994 255.878 96.1925C256.422 95.9805 256.618 95.9693 257.364 96.1088C259.306 96.4771 259.812 96.2427 259.486 95.1211C259.366 94.7026 259.366 94.5296 259.491 94.3789C259.72 94.0887 260.563 94.1334 261.08 94.457C261.738 94.87 262.075 94.8086 262.674 94.178C262.968 93.8711 263.283 93.62 263.381 93.62C263.729 93.62 264.502 92.7662 264.595 92.2807C264.682 91.8064 265.079 91.3878 265.443 91.3878C265.715 91.3878 267.516 90.5005 267.881 90.188C268.05 90.043 268.517 89.3566 268.915 88.6646C269.818 87.1077 270.433 86.5775 271.483 86.4659C271.896 86.4269 272.489 86.2539 272.805 86.0921C273.208 85.88 273.708 85.774 274.486 85.7293C276.173 85.64 276.233 85.4559 275.395 82.8945C274.764 80.9693 274.726 80.2996 275.172 79.3231C275.553 78.4972 275.895 78.1512 277.054 77.4202C277.93 76.8677 278.6 76.7338 278.904 77.0463C279.116 77.2639 279.111 77.9168 278.899 78.5195C278.757 78.9213 278.768 79.0552 278.97 79.4124C279.116 79.6802 279.203 80.1322 279.203 80.6568C279.203 81.1423 279.263 81.4827 279.345 81.4827C279.427 81.4827 279.737 81.2818 280.036 81.0362C280.411 80.7237 280.776 80.5619 281.217 80.5117C281.842 80.4391 281.859 80.428 281.897 79.9034C281.935 79.4737 281.744 78.9771 280.863 77.1858C280.27 75.9804 279.742 74.7583 279.693 74.4626C279.601 73.9603 279.209 73.3911 278.948 73.3911C278.882 73.3911 278.534 73.6311 278.17 73.9324C277.8 74.2282 276.902 74.8867 276.167 75.3945C274.965 76.2316 274.769 76.3208 274.154 76.3208C272.702 76.3208 270.906 75.0429 270.906 74.005C270.906 73.7316 270.83 73.3744 270.743 73.207C270.58 72.9057 270.384 71.5719 270.275 69.9704C270.242 69.5128 270.182 68.659 270.139 68.0731C270.036 66.6501 270.21 66.3264 271.63 65.3554C273.023 64.4012 274.405 63.3967 275.03 62.8889C275.33 62.6378 275.765 62.4536 276.222 62.3811C276.984 62.2583 276.896 62.3309 279.187 59.8141C279.514 59.457 279.829 59.1612 279.889 59.1612C280.221 59.1612 280.912 58.2851 281.434 57.2081C282.033 55.9748 283.034 54.4793 284.122 53.207C284.449 52.8275 284.927 52.2081 285.188 51.8398C285.45 51.4659 285.727 51.0753 285.798 50.9748C286.206 50.4112 284.829 50.4503 283.866 51.025C283.268 51.3878 283.012 51.3599 283.012 50.9469C283.012 50.6679 283.398 50.2773 284.122 49.8364C284.394 49.669 284.889 49.2003 285.227 48.7985C285.564 48.3967 286.119 47.9168 286.462 47.727C287.076 47.3866 287.098 47.3866 287.495 47.6266L287.904 47.8721L288.491 47.3197C288.812 47.0128 289.411 46.6277 289.819 46.4659C290.227 46.3041 290.776 45.9581 291.037 45.707C291.886 44.8811 292.343 44.775 293.486 45.121C294.025 45.2884 294.182 45.2828 294.792 45.0652C295.777 44.7192 296.217 44.4569 296.68 43.9547C297.344 43.2348 297.746 43.0842 298.709 43.1902C299.514 43.2795 299.618 43.2516 300.755 42.6936C301.827 42.169 302.023 42.1132 302.638 42.1913C303.046 42.2415 303.437 42.3866 303.617 42.554C303.981 42.9056 304.286 42.9112 304.83 42.5764C305.059 42.4313 305.499 42.2694 305.799 42.2192C306.256 42.1411 306.424 42.1857 306.822 42.4815C307.502 42.9893 308.008 43.2069 308.878 43.3688C309.765 43.5362 310.69 44.0831 310.799 44.5016C310.842 44.669 310.766 44.9257 310.614 45.1266C310.01 45.9078 310.304 46.0641 312.279 46.0139C313.465 45.9804 313.634 46.0083 313.982 46.2929C314.689 46.8621 315.037 46.9849 316.539 47.1578C317.366 47.2527 318.346 47.4592 318.715 47.6099C319.347 47.8721 321.855 49.1054 322.323 49.3844C322.437 49.4514 322.861 49.6579 323.275 49.842C324.771 50.5172 325.93 51.3654 326.676 52.3253C327.29 53.1233 327.312 53.9436 326.73 54.5797C325.56 55.8576 324.004 56.65 322.66 56.65C321.768 56.65 318.356 55.9134 316.365 55.2884C314.967 54.8532 314.657 54.9927 315.456 55.7014C316.92 56.996 316.789 56.7784 316.882 58.0619C317.023 59.9536 317.41 60.5954 318.862 61.3543C319.499 61.6835 320.886 62.0128 321.175 61.8956C321.577 61.7393 321.349 61.3878 320.582 60.986C319.689 60.5284 319.526 60.3666 319.396 59.8309C319.325 59.5351 319.379 59.3788 319.651 59.0998C320.13 58.6088 320.74 58.6311 321.567 59.1668C321.926 59.4012 322.47 59.6467 322.78 59.7137C323.09 59.7751 323.667 59.909 324.064 60.0094C324.695 60.1657 324.809 60.1601 325 59.9648C325.201 59.7527 325.19 59.6746 324.858 58.9826C324.662 58.5641 324.499 58.1233 324.499 57.9949C324.499 57.5931 325.081 57.1579 327.29 55.9023C328.705 55.0931 329.08 55.0206 329.88 55.3833C331.023 55.9023 331.377 55.746 331.518 54.6746C331.594 54.1054 331.567 54.0161 331.181 53.6422C330.669 53.1456 330.658 52.9838 331.094 52.0239C331.279 51.6166 331.436 51.159 331.436 51.0139C331.436 50.8688 331.192 50.5061 330.892 50.2159C330.381 49.7192 330.201 49.2282 330.462 49.0607C330.528 49.0161 330.941 49.0496 331.382 49.1277C331.823 49.2114 332.584 49.323 333.08 49.3844C333.569 49.4458 334.097 49.5686 334.255 49.6523C334.598 49.842 335.18 50.5395 335.468 51.1032C335.746 51.6612 335.539 51.8733 334.576 52.0295C333.069 52.275 332.976 53.1009 334.38 53.8041C335.784 54.5072 336.807 54.2561 337.117 53.1288C337.22 52.7605 337.345 52.4648 337.4 52.4648C337.454 52.4648 337.922 52.1802 338.444 51.8398C338.967 51.4938 339.462 51.2092 339.549 51.2092C339.63 51.2092 340.18 50.9804 340.773 50.707C341.97 50.1378 343.57 49.5351 343.869 49.5351C343.978 49.5351 344.506 49.3063 345.044 49.0217C345.839 48.6087 346.181 48.5139 346.856 48.5027L347.694 48.486L347.667 48.9101C347.65 49.1389 347.618 49.4849 347.596 49.6746C347.536 50.1657 347.971 50.1936 348.875 49.7583C349.468 49.4737 349.859 49.4012 351.045 49.3509C352.33 49.3007 352.602 49.2449 353.385 48.8599C354.751 48.1846 355.3 48.2683 355.937 49.2616L356.16 49.602L356.927 49.1891C358.064 48.5641 358.102 47.8721 357.02 47.3085C356.731 47.1578 356.465 46.9402 356.421 46.8286C356.378 46.7114 356.1 46.4938 355.806 46.3375C355.153 45.9971 354.56 45.2996 354.56 44.8699C354.56 44.5072 354.947 44.0942 355.289 44.0942C355.665 44.0942 356.628 44.6411 357.145 45.1489C357.683 45.679 358.614 45.9692 360.273 46.1255C360.834 46.1757 361.655 46.3375 362.096 46.4826C362.531 46.6277 362.95 46.7449 363.021 46.7449C363.331 46.7449 365.682 48.0061 365.975 48.3353C366.324 48.7204 366.373 49.1389 366.193 50.1824C366.106 50.6567 366.15 50.8688 366.405 51.3431L366.721 51.9179L366.46 52.4369C366.122 53.0898 364.931 54.3063 364.028 54.9201C363.315 55.4 362.471 56.0418 360.654 57.4927C360.083 57.9559 359.256 58.5195 358.821 58.7538C358.385 58.9882 357.955 59.2561 357.863 59.3454C357.618 59.5909 357.009 61.4547 357.009 61.957C357.009 62.1913 356.9 62.582 356.769 62.8275C356.563 63.2181 356.53 63.7092 356.519 66.4882C356.508 69.4793 356.486 69.7527 356.198 70.5284C355.921 71.265 355.882 71.6501 355.855 73.6702C355.834 75.5787 355.779 76.1255 355.54 76.8789C354.903 78.8934 354.56 80.0876 354.56 80.2996C354.56 80.7461 354.974 81.3208 355.654 81.8231C356.715 82.6043 356.976 83.5641 356.535 85.0541C356.421 85.428 356.329 85.9693 356.329 86.2539C356.329 86.5385 356.274 86.8008 356.204 86.8454C356.133 86.89 355.98 87.236 355.855 87.6099C355.534 88.6088 355.774 89.1222 356.9 89.8365C358.396 90.7907 358.592 91.0809 358.13 91.6557C357.945 91.8901 357.662 91.9793 356.829 92.0742C355.638 92.2137 355.001 92.091 354.62 91.6557C354.386 91.3934 354.272 91.3767 353.14 91.4715C352.466 91.5218 351.715 91.6557 351.475 91.7561C350.529 92.1635 348.32 91.8733 347.552 91.2483C346.834 90.6624 345.474 90.2773 343.776 90.188C342.775 90.1322 342.656 90.1601 341.736 90.6289C339.266 91.8789 339.081 92.0351 339.026 92.9001C338.988 93.486 338.95 93.553 338.624 93.5921C338.357 93.6256 338.194 93.5307 337.971 93.207C337.617 92.7048 337.296 92.6713 336.915 93.0954C336.475 93.5976 336.333 93.9771 336.333 94.6635C336.333 95.0151 336.241 95.5285 336.126 95.8019C336.018 96.0809 335.925 96.4157 335.925 96.5497C335.925 96.8677 337.198 98.0843 337.536 98.0843C337.955 98.0843 338.493 98.62 338.64 99.1892C338.722 99.4794 338.967 99.9593 339.19 100.249C339.413 100.534 339.598 100.88 339.598 101.008C339.598 101.326 339.13 101.762 338.303 102.208C337.465 102.66 337.231 102.872 336.73 103.637C336.246 104.368 336.23 104.825 336.654 105.344C336.839 105.568 337.079 106.176 337.215 106.756C337.345 107.325 337.748 108.352 338.118 109.061C338.863 110.495 338.918 110.807 338.477 111.12C338.031 111.444 337.557 111.382 336.877 110.914C336.54 110.685 335.865 110.294 335.381 110.054C334.897 109.809 334.189 109.362 333.82 109.061L333.139 108.514L332.117 108.587C331.148 108.653 331.056 108.631 330.261 108.179C329.63 107.816 329.157 107.671 328.357 107.571C327.769 107.498 327.073 107.376 326.812 107.297C326.55 107.219 326.153 107.152 325.93 107.152C325.702 107.152 325.364 107.069 325.179 106.963C324.407 106.544 323.716 106.12 323.166 105.741C322.845 105.517 322.535 105.339 322.475 105.339C322.421 105.339 321.86 104.993 321.24 104.574C319.907 103.676 319.749 103.614 319.281 103.799C319.085 103.871 318.634 103.972 318.28 104.016C317.921 104.066 317.323 104.251 316.953 104.429C315.728 105.026 315.288 105.116 314.901 104.859C314.711 104.73 314.526 104.446 314.482 104.223C314.428 103.955 314.243 103.715 313.944 103.536C313.427 103.224 313.378 102.984 313.71 102.398C313.987 101.924 313.949 101.868 313.188 101.689C312.867 101.617 312.404 101.405 312.165 101.215C311.882 100.992 311.55 100.874 311.223 100.874C310.788 100.874 310.614 100.98 310.07 101.555C309.716 101.929 309.237 102.649 309.003 103.157C308.721 103.754 308.372 104.239 307.986 104.563C307.496 104.982 307.36 105.205 307.159 105.969C307.028 106.466 306.756 107.108 306.555 107.398C306.038 108.129 305.962 108.665 306.256 109.552C306.49 110.261 306.62 110.406 307.583 111.008C307.991 111.265 307.627 111.499 306.653 111.605C305.782 111.695 305.369 111.89 304.444 112.649C303.9 113.095 303.818 113.079 302.872 112.37C302.458 112.052 302.295 112.018 301.631 112.074C300.657 112.164 300.162 112.431 299.89 113.028C299.71 113.414 299.596 113.497 299.264 113.486C299.041 113.48 298.753 113.43 298.622 113.369C298.274 113.213 298.317 113.525 298.72 114.061C298.9 114.312 299.15 114.758 299.27 115.054C299.389 115.355 299.678 115.718 299.917 115.874C300.543 116.276 300.586 116.912 300.037 117.476C299.808 117.705 299.509 117.895 299.362 117.895C298.965 117.895 298.742 118.252 298.84 118.732C298.954 119.318 298.834 119.541 298.22 119.859C297.773 120.093 297.61 120.116 297.235 119.993C296.99 119.909 296.663 119.703 296.506 119.53C296.152 119.145 295.39 117.504 295.39 117.124C295.39 116.974 295.281 116.678 295.151 116.477C294.71 115.78 293.442 113.938 292.996 113.335C292.409 112.543 292.343 112.286 292.534 111.477C292.8 110.344 292.523 109.948 290.629 108.748C290.292 108.531 289.895 108.291 289.748 108.207C287.213 106.778 286.217 105.941 285.488 104.608C285.248 104.167 285.003 103.804 284.944 103.804C284.889 103.804 284.704 103.905 284.536 104.022C284.019 104.396 283.66 104.234 283.42 103.525C283.181 102.811 282.811 102.655 282.256 103.028C281.967 103.224 281.924 103.358 281.924 104.061C281.924 104.976 282.027 105.155 283.355 106.533C283.801 106.996 284.487 107.789 284.884 108.296C285.477 109.072 285.711 109.262 286.298 109.463C286.685 109.597 287.251 109.937 287.561 110.222C287.865 110.506 288.589 111.008 289.166 111.332C290.662 112.169 291.402 113.151 291.043 113.838C290.831 114.245 290.608 114.2 289.949 113.642C289.307 113.09 289.28 113.079 288.937 113.335C288.709 113.508 288.709 113.547 288.91 113.955C289.035 114.195 289.193 114.429 289.269 114.474C289.53 114.641 289.4 115.233 288.905 116.081C288.393 116.968 288.023 117.303 287.305 117.549C286.924 117.671 286.881 117.749 286.794 118.486C286.674 119.474 286.5 119.82 286.081 119.926C285.64 120.043 285.254 119.903 284.405 119.334C284.013 119.072 283.496 118.787 283.252 118.704C282.669 118.508 281.924 117.934 281.924 117.688C281.924 117.242 282.495 117.058 283.894 117.052C285.553 117.046 286.358 116.896 286.706 116.539C287.049 116.187 287.343 115.316 287.261 114.892C287.125 114.156 284.731 111.957 283.594 111.516C283.018 111.299 281.363 110.104 280.411 109.228C279.84 108.698 279.051 107.783 278.659 107.186C277.794 105.886 277.163 105.339 276.521 105.339C275.972 105.339 275.83 105.411 274.263 106.472C272.653 107.565 272.288 107.666 270.797 107.437C268.583 107.102 268.637 107.102 268.191 107.426C267.826 107.694 267.778 107.811 267.778 108.408C267.778 108.782 267.723 109.239 267.652 109.424C267.435 110.01 266.651 110.674 265.601 111.17C264.099 111.879 263.463 112.387 262.87 113.33C262.288 114.245 262.228 114.619 262.543 115.249C262.707 115.568 262.717 115.729 262.603 115.953C262.418 116.31 259.937 119.15 259.589 119.407C259.175 119.708 258.577 119.831 257.396 119.859C256.101 119.887 255.1 120.127 254.202 120.612C253.441 121.031 253.528 121.025 253.011 120.701ZM275.585 115.506C275.384 115.283 275.324 114.987 275.313 114.217C275.308 113.67 275.253 112.895 275.194 112.498L275.085 111.773L275.569 111.566C276.254 111.276 276.439 110.874 276.091 110.422C275.7 109.915 275.618 109.351 275.852 108.782C276.08 108.218 276.478 107.956 277 108.017C277.332 108.056 277.37 108.118 277.408 108.715C277.435 109.111 277.364 109.535 277.239 109.786C276.945 110.367 276.973 110.964 277.299 111.271C277.74 111.678 277.87 112.454 277.724 113.815C277.609 114.915 277.555 115.065 277.174 115.417C276.646 115.897 275.961 115.936 275.585 115.506ZM266.374 114.73C266.064 114.418 266.542 113.709 267.065 113.709C267.778 113.709 268.011 114.15 267.527 114.597C267.282 114.825 266.548 114.909 266.374 114.73ZM320.555 102.744C320.952 102.576 321.12 102.42 321.175 102.147C321.218 101.946 321.305 101.516 321.376 101.198C321.545 100.445 321.55 100.489 321.251 100.328C320.745 100.049 318.193 100.78 317.529 101.393C317.203 101.695 317.219 102.359 317.551 102.543C317.698 102.621 318.052 102.694 318.335 102.699C318.623 102.705 318.977 102.761 319.129 102.828C319.548 103.012 319.956 102.989 320.555 102.744ZM253.8 93.3242C253.506 93.0117 253.615 92.8052 254.322 92.3365C254.795 92.0184 255.116 91.6724 255.34 91.226C255.726 90.4559 255.633 90.3108 254.719 90.2439C254.143 90.2048 254.11 90.1769 254.11 89.7863C254.11 89.4291 254.197 89.3231 254.692 89.0831C255.612 88.6367 255.731 88.3019 255.198 87.7048C254.79 87.2528 254.785 87.2305 255.149 86.784C255.367 86.5106 255.595 86.4213 256.183 86.3655C257.124 86.2762 257.347 86.0084 256.999 85.3722C256.868 85.1378 256.76 84.6914 256.76 84.3789V83.8153L256.058 83.899C255.389 83.9827 255.345 83.9659 254.915 83.486C254.349 82.8499 254.023 82.9001 253.87 83.6423C253.8 83.9883 253.571 84.3956 253.272 84.7081C252.75 85.255 252.75 85.2829 252.891 86.9347C252.978 87.9001 252.956 88.034 252.663 88.4972C252.303 89.0552 251.199 89.7137 250.611 89.7137C250.416 89.7137 249.746 89.9648 249.126 90.2718C247.766 90.947 247.33 90.9693 246.58 90.4113C246.112 90.0653 246.014 89.909 246.014 89.5296C246.014 89.0943 246.318 88.5363 246.863 87.9838C247.184 87.6546 247.162 87.0798 246.814 86.6947C246.46 86.3097 246.324 85.2717 246.552 84.7025C246.743 84.2394 247.265 83.9938 248.065 83.9938C248.544 83.9938 248.587 83.9604 248.767 83.4023C249.034 82.582 249.561 82.2472 250.758 82.13C251.286 82.0798 252.151 82.1021 252.69 82.1802C253.729 82.3309 254.039 82.236 254.039 81.7617C254.039 81.4269 253.778 81.2316 253.147 81.092L252.608 80.9804L252.603 80.082C252.581 77.9336 252.548 77.8443 251.705 77.7215C251.117 77.6378 251.117 77.6378 251.145 77.1077C251.161 76.8119 251.117 76.4548 251.041 76.3097C250.851 75.947 251.063 75.5731 251.749 75.0653C252.325 74.6356 252.684 74.6579 252.864 75.1322C252.94 75.3387 252.483 76.2929 252.211 76.4938C252.021 76.6278 253.245 76.6278 253.452 76.4938C253.539 76.4324 253.653 76.1981 253.713 75.9693C253.941 75.015 254.447 74.6467 255.807 74.4291C256.145 74.3789 256.586 74.2505 256.787 74.1445C257.266 73.8934 257.636 73.899 257.848 74.1557C258.06 74.4235 257.842 75.0318 257.358 75.4949C256.673 76.159 257.206 76.7059 258.365 76.5329C259.018 76.4324 259.616 76.7115 259.616 77.1133C259.616 77.236 259.366 77.8778 259.056 78.5362C258.441 79.87 258.37 80.322 258.751 80.601C259.306 81.0083 259.932 81.717 260.187 82.2304C260.334 82.5318 260.851 83.207 261.341 83.7371C261.939 84.3956 262.369 85.0318 262.679 85.7293C263.174 86.8454 263.534 87.2026 264.176 87.2026C264.404 87.2026 264.731 87.303 264.91 87.4313C265.193 87.6378 265.22 87.7383 265.15 88.4135C265.101 88.9269 264.943 89.3733 264.654 89.8197C264.399 90.2104 264.268 90.5563 264.323 90.6847C264.377 90.8019 264.442 91.0697 264.48 91.2818C264.529 91.5831 264.48 91.6892 264.225 91.784C263.566 92.0407 261.559 92.3532 260.704 92.3365C258.865 92.303 257.423 92.5151 256.488 92.9671C255.492 93.447 254.094 93.6311 253.8 93.3242ZM285.776 84.9871C286.086 84.8421 286.56 84.6802 286.821 84.6244C287.082 84.5686 287.887 84.3119 288.605 84.0496C290.287 83.4414 291.38 83.3967 291.935 83.9213C292.137 84.1166 292.343 84.2729 292.392 84.2729C292.436 84.2729 292.74 84.0217 293.061 83.7148C293.393 83.3967 293.78 83.1568 293.959 83.1568C294.144 83.1568 294.422 82.9838 294.623 82.7327C294.96 82.3253 294.966 82.2639 294.89 80.9358C294.813 79.6914 294.835 79.4961 295.113 78.9101C295.281 78.553 295.662 77.9447 295.956 77.5708C296.364 77.0407 296.571 76.8789 296.865 76.8789C297.251 76.8789 298.307 77.4871 298.638 77.9001C298.856 78.1735 299.476 78.2126 299.716 77.967C299.808 77.8722 299.879 77.4313 299.879 76.9849C299.879 76.1925 299.857 76.1423 299.183 75.4057C298.796 74.9927 298.426 74.6914 298.35 74.736C298.279 74.7807 298.132 75.0318 298.029 75.2885C297.926 75.5452 297.681 75.8633 297.485 75.9916C297.153 76.2148 297.11 76.2148 296.669 75.9749C296.413 75.8354 296.206 75.6177 296.206 75.4949C296.206 75.3722 296.489 74.976 296.832 74.6133C297.354 74.0552 297.534 73.9492 297.958 73.9492C298.345 73.9492 298.562 73.8487 298.856 73.5362C299.128 73.2405 299.455 73.0787 299.999 72.967C300.418 72.8833 300.994 72.7271 301.283 72.6155C301.827 72.3978 303.769 72.3253 304.792 72.4815C305.287 72.5597 305.51 72.5095 306.12 72.1802C307.094 71.6612 307.246 71.399 306.843 70.986C306.571 70.707 306.424 70.6735 305.489 70.707C304.498 70.7461 301.811 71.226 300.156 71.6612C298.856 72.0016 298.263 71.9291 297.311 71.2985C296.848 70.9916 296.419 70.7405 296.359 70.7405C296.293 70.7405 296.081 70.6121 295.885 70.4503C295.537 70.1713 295.526 70.1266 295.526 68.5697C295.526 67.6936 295.456 66.7059 295.368 66.3766C295.276 66.0195 295.254 65.5117 295.314 65.0931C295.423 64.3398 295.575 64.1612 297.246 62.7661C298.677 61.5664 301.332 58.9213 301.413 58.6143C301.577 57.9614 300.793 57.4257 299.471 57.2806C298.143 57.1411 297.529 57.3364 296.848 58.1177C295.945 59.1556 295.651 59.7193 295.744 60.2271C295.923 61.2036 295.26 61.8789 292.599 63.4079C290.863 64.4068 290.227 65.2327 289.802 67.0239C289.503 68.3074 289.498 68.3577 289.732 68.9827C290.025 69.7695 290.591 70.3722 291.424 70.7795C292.115 71.1199 292.305 71.5552 291.946 71.9737C291.837 72.1021 291.549 72.5764 291.304 73.0228C290.945 73.6813 290.673 73.9659 289.944 74.4514C288.932 75.1211 288.801 75.3722 288.937 76.4324C288.986 76.8175 288.954 77.2583 288.856 77.5039C288.769 77.7383 288.649 78.3633 288.589 78.899C288.486 79.803 288.437 79.9146 287.952 80.3443C287.495 80.7516 287.37 80.7963 286.908 80.7237C286.271 80.6177 285.395 81.0809 284.628 81.9179C284.073 82.5206 283.436 82.6434 282.996 82.2304C282.642 81.9068 282.397 82.0686 281.962 82.8889C281.755 83.2907 281.51 83.7427 281.423 83.899C281.124 84.4347 281.456 84.5407 282.506 84.2505C283.295 84.0385 283.698 84.1668 284.068 84.7583C284.432 85.3387 284.878 85.4001 285.776 84.9871ZM280.281 84.4905C280.411 84.3343 280.368 84.2115 280.063 83.8711C279.769 83.5474 279.552 83.4414 279.138 83.4302C278.273 83.3967 278.23 83.4135 278.278 83.7483C278.311 83.9938 278.502 84.1333 279.138 84.3621C280.156 84.736 280.09 84.7305 280.281 84.4905ZM290.434 78.6144C290.319 78.4916 290.221 78.3633 290.221 78.3298C290.221 78.1847 290.95 76.7896 291.141 76.5664C291.413 76.2483 291.81 76.2539 291.979 76.5775C292.229 77.0519 291.233 78.832 290.716 78.832C290.678 78.832 290.553 78.7316 290.434 78.6144ZM259.807 70.7963C259.736 70.5117 259.774 70.3722 259.97 70.2271C260.383 69.9146 260.639 70.0541 260.639 70.601C260.639 71.0307 260.59 71.092 260.269 71.1311C259.964 71.1702 259.883 71.1088 259.807 70.7963ZM230.3 62.9949C229.522 62.7215 228.668 62.515 228.304 62.5094C227.074 62.5094 226.611 62.1021 227.02 61.3934C227.536 60.4949 227.226 60.1266 225.877 60.0317C225.115 59.9759 224.892 59.9034 224.778 59.6913C224.571 59.2896 224.827 59.0719 225.627 58.9771C226.388 58.8822 226.971 58.5697 226.971 58.2572C226.971 57.9335 226.78 57.9001 225.681 58.0451C223.945 58.2684 223.662 57.8331 224.767 56.6054C225.126 56.2092 225.523 55.7125 225.648 55.5061C225.904 55.0875 226.584 54.8867 227.21 55.0373C227.422 55.0931 227.999 55.573 228.554 56.1701C229.631 57.3197 229.838 57.3643 230.17 56.544C230.371 56.0641 230.382 56.0585 231.019 56.1422C231.476 56.198 231.737 56.1646 231.927 56.0195C232.248 55.7683 232.596 55.7572 232.945 55.9804C233.146 56.1032 233.326 56.1032 233.739 55.9804C234.038 55.8855 234.533 55.813 234.844 55.813C235.246 55.813 235.475 55.7293 235.643 55.5228C235.981 55.1099 236.568 54.8253 236.857 54.9313C236.993 54.9815 237.281 55.1489 237.493 55.2996C237.727 55.467 238.081 55.573 238.375 55.5619C238.913 55.5396 239.349 55.8521 239.349 56.265C239.349 56.6947 239.572 56.996 240.295 57.5652C241.112 58.2014 241.171 58.5697 240.627 59.5239C239.985 60.6456 238.979 61.3152 236.764 62.0965C236.051 62.3476 235.029 62.7606 234.49 63.0173C233.146 63.659 232.183 63.6534 230.3 62.9949ZM338.254 48.8543C337.933 48.525 337.878 47.9 338.14 47.5317C338.569 46.9235 340.093 46.823 340.876 47.3532C341.333 47.6545 341.323 48.0284 340.855 48.5641C340.523 48.9436 340.37 48.9994 339.516 49.0719C338.646 49.1445 338.515 49.1221 338.254 48.8543ZM351.633 44.2337C351.41 44.1779 350.708 44.1165 350.072 44.1054C348.7 44.0831 347.395 43.8152 346.834 43.4525C346.611 43.3074 346.024 42.8665 345.534 42.4759C344.946 42.0016 344.451 41.7281 344.097 41.6723C343.031 41.4938 342.601 40.1601 343.374 39.4235C343.581 39.2281 343.869 39.0328 344.016 38.9826C344.565 38.8152 344.767 38.4971 344.767 37.8051C344.767 37.1522 344.788 37.1188 345.55 36.5161C346.66 35.6344 346.943 35.2828 347.036 34.6634C347.133 34.0217 347.378 33.6924 348.042 33.3464C348.309 33.2069 348.684 32.8833 348.875 32.6266C349.065 32.3755 349.381 31.9904 349.582 31.7728C349.816 31.5161 349.936 31.2315 349.936 30.9134C349.936 30.333 350.18 30.0652 350.833 29.9424C351.105 29.8866 351.736 29.5853 352.232 29.2728C353.837 28.246 355.164 27.6433 356.655 27.2638C357.101 27.1522 357.645 26.9569 357.874 26.8397C358.157 26.6891 358.761 26.6054 359.789 26.5775C360.616 26.5496 361.721 26.4324 362.243 26.3152C362.771 26.198 363.353 26.0975 363.538 26.0975C363.723 26.0975 364.213 25.9078 364.626 25.6846C366.987 24.3955 367.058 24.3676 368.391 24.362C369.594 24.3565 369.653 24.3676 370.056 24.7638C370.524 25.2214 370.584 25.6567 370.257 26.1645C369.991 26.5886 369.447 26.9123 368.228 27.3754C366.732 27.9446 363.641 28.8877 363.288 28.8877C363.162 28.8821 362.635 29.0161 362.112 29.1723C359.381 29.9982 359.087 30.1322 357.188 31.4101C356.655 31.7728 355.844 32.2694 355.387 32.5205C354.93 32.7717 354.56 33.0284 354.56 33.0953C354.56 33.1623 353.728 34.0663 352.716 35.1043C351.263 36.5886 350.795 37.1634 350.523 37.7884C349.919 39.1668 349.903 39.3286 350.24 40.2996C350.545 41.1757 350.975 41.7337 352.351 43.0284C352.993 43.6311 353.042 43.804 352.678 44.1444C352.411 44.39 352.275 44.4011 351.633 44.2337ZM287.74 26.0864C287.534 26.0306 287.082 25.7292 286.739 25.4167C286.396 25.1098 285.831 24.7136 285.482 24.5462C285.134 24.3732 284.699 24.1165 284.519 23.977C284.16 23.698 283.692 22.9837 283.692 22.7214C283.692 22.6321 283.589 22.4424 283.458 22.2973C283.328 22.1466 283.192 21.7114 283.148 21.3152L283.077 20.6065L282.403 20.4391C281.331 20.1768 280.58 19.8587 280.041 19.429C279.769 19.217 279.378 18.9324 279.171 18.7984C278.676 18.4803 278.687 18.0562 279.203 17.7549C279.786 17.4145 279.835 17.1076 279.405 16.4379C278.79 15.4893 278.91 15.0652 279.976 14.4234C280.417 14.1611 280.662 14.0942 280.939 14.1723C282.098 14.4848 283.611 14.602 284.465 14.4457C284.987 14.3509 285.096 14.3899 285.722 14.8587C286.097 15.1433 286.462 15.3386 286.527 15.2995C286.592 15.2549 286.685 14.9982 286.728 14.7192C286.772 14.4402 286.881 14.1277 286.968 14.0161C287.196 13.737 288.034 13.7761 288.66 14.0998C288.948 14.256 289.383 14.3788 289.623 14.3788C290.031 14.3788 290.053 14.3509 290.14 13.6812C290.259 12.7716 290.619 12.4982 291.543 12.6265C292.104 12.7047 292.256 12.6712 292.664 12.3643C293.198 11.9569 293.698 11.9122 294.144 12.2303C294.492 12.4814 296.032 13.1232 296.283 13.1232C296.37 13.1232 296.68 12.9056 296.963 12.6377C297.545 12.0852 297.822 12.035 298.339 12.3866C298.595 12.554 299.003 12.6321 299.732 12.6433C300.298 12.6489 301.19 12.7326 301.718 12.8274C304.613 13.3408 304.536 13.3185 304.808 13.698C305.037 14.0105 305.048 14.1165 304.906 14.3955C304.58 15.0484 304.177 15.3442 302.687 16.0361C300.167 17.2024 298.769 17.4312 297.431 16.8899C296.941 16.6946 296.413 16.6109 295.624 16.6053C294.101 16.6053 293.497 16.4379 293.029 15.9022C292.648 15.4669 292.142 15.2549 291.141 15.1154C290.706 15.0596 290.629 15.0875 290.629 15.3163C290.629 15.4614 290.706 15.6846 290.798 15.8129C291.097 16.2091 292.528 17.0015 293.121 17.0964C294.079 17.2527 294.541 17.448 294.765 17.7995C294.884 17.9837 295.178 18.1734 295.423 18.2236C295.728 18.285 295.994 18.4971 296.283 18.8933C296.593 19.3286 296.903 19.5574 297.539 19.8196C298.051 20.0317 298.568 20.3721 298.84 20.6734C299.302 21.1924 299.449 21.2649 300.309 21.4156C300.886 21.5161 301.071 21.8453 300.75 22.208C300.412 22.5931 298.388 23.7259 298.045 23.7259C297.877 23.7259 297.577 23.5975 297.387 23.4413C297.077 23.1902 296.914 23.1679 296.212 23.246C294.868 23.4022 294.28 22.7828 294.857 21.823C295.086 21.4435 295.129 21.2426 295.037 21.0027C294.922 20.7069 293.29 19.2616 293.072 19.2616C292.833 19.2616 292.229 19.8978 291.903 20.4949C291.707 20.852 291.141 21.756 290.646 22.5038C290.151 23.246 289.498 24.3397 289.204 24.9312C288.627 26.0585 288.366 26.265 287.74 26.0864ZM285.461 20.0986C285.711 19.8699 285.874 19.6411 285.831 19.5908C285.705 19.4625 284.541 19.8196 284.361 20.0428C284.28 20.1433 284.253 20.294 284.302 20.3721C284.465 20.6455 285.003 20.5172 285.461 20.0986ZM350.24 14.0216C349.587 13.5529 349.985 13.006 351.198 12.6991C352.482 12.3698 352.145 12.0127 350.545 12.0071C349.419 12.0071 347.683 11.7058 347.454 11.4714C347.057 11.064 348.325 9.95912 349.745 9.47921C350.148 9.34528 350.763 9.03278 351.111 8.78167C351.655 8.4022 351.932 8.31291 353.021 8.19573C354.549 8.02832 355.012 8.16225 354.941 8.74819C354.898 9.16113 354.762 9.26158 353.88 9.52386C353.173 9.73591 353.026 10.0763 353.461 10.4893C353.837 10.852 353.82 11.2426 353.407 11.6109C352.961 12.0071 353.08 12.1466 353.869 12.1466C354.631 12.1466 354.968 12.4312 354.968 13.0841C354.968 13.6701 354.702 13.8431 353.782 13.8486C353.352 13.8486 352.509 13.9379 351.905 14.0439C350.561 14.2839 350.605 14.2839 350.24 14.0216ZM336.845 13.8821C336.458 13.7594 336.137 13.5529 336.045 13.3631C335.816 12.9223 335.664 12.8498 334.973 12.8442C333.781 12.8386 332.818 12.3308 333.014 11.8062C333.15 11.4491 334.07 11.1645 335.555 11.0306C337.661 10.8408 337.726 10.8464 338.292 11.2426C338.847 11.6277 339.026 11.5886 339.581 10.9803C340.267 10.227 341.317 10.1768 342.427 10.8408C342.917 11.131 343.009 11.2538 342.971 11.5607C342.917 12.0239 342.258 12.4926 341.393 12.6879C341.04 12.766 340.566 12.9223 340.343 13.0451C340.12 13.1623 339.815 13.2627 339.663 13.2627C339.511 13.2627 339.157 13.4245 338.874 13.6198C338.221 14.0774 337.661 14.15 336.845 13.8821ZM344.571 13.7426C344.097 13.2515 344.886 12.6544 345.915 12.7326C346.399 12.7716 346.47 12.8218 346.508 13.1455C346.54 13.4022 346.459 13.5808 346.241 13.737C345.839 14.0272 344.854 14.0272 344.571 13.7426ZM355.948 12.8386C355.24 12.5149 355.213 12.208 355.817 11.41C356.41 10.6232 356.563 10.5172 357.297 10.333C358.364 10.0652 360.273 10.6176 360.273 11.1924C360.273 11.2705 360.05 11.6109 359.778 11.9513C359.392 12.4312 359.136 12.6098 358.592 12.766C357.362 13.1065 356.579 13.1288 355.948 12.8386ZM361.122 11.7281C360.567 11.3821 360.562 11.0864 361.106 10.7794C361.34 10.6511 361.731 10.4056 361.976 10.2381C362.776 9.70243 364.485 9.64663 364.969 10.1433C365.279 10.4669 365.214 10.9915 364.833 11.2482C364.414 11.5328 362.673 12.0015 362.042 12.0015C361.78 12.0071 361.367 11.8844 361.122 11.7281Z"
-                                            fill-rule="evenodd" clip-rule="evenodd" fill="#C7B0E8"
-                                            stroke-linejoin="bevel" stroke="#C7B0E8" />
+                                            fill-rule="evenodd" clip-rule="evenodd" fill="#C7B0E8" stroke-linejoin="bevel"
+                                            stroke="#C7B0E8" />
                                     </a>
                                     <a class="continent" href="#zone-carte" data-popup="popup-afrique">
                                         <title>Afrique</title>
@@ -419,8 +612,7 @@
                                 </table>
                             </div>
                         </aside>
-                        <aside id="popup-europe" class="popup-carte collapse" data-place="droite" data-x="53"
-                            data-y="31">
+                        <aside id="popup-europe" class="popup-carte collapse" data-place="droite" data-x="53" data-y="31">
                             <div class="bandeau-popup bandeau-europe">
                                 <h3>Europe</h3>
                                 <button type="button" class="fermer" aria-label="Fermer">×</button>
@@ -507,8 +699,7 @@
                                 </table>
                             </div>
                         </aside>
-                        <aside id="popup-afrique" class="popup-carte collapse" data-place="droite" data-x="52"
-                            data-y="54">
+                        <aside id="popup-afrique" class="popup-carte collapse" data-place="droite" data-x="52" data-y="54">
                             <div class="bandeau-popup bandeau-afrique">
                                 <h3>Afrique</h3>
                                 <button type="button" class="fermer" aria-label="Fermer">×</button>
@@ -675,8 +866,7 @@
                                 </table>
                             </div>
                         </aside>
-                        <aside id="popup-oceanie" class="popup-carte collapse" data-place="gauche" data-x="76"
-                            data-y="67">
+                        <aside id="popup-oceanie" class="popup-carte collapse" data-place="gauche" data-x="76" data-y="67">
                             <div class="bandeau-popup bandeau-oceanie">
                                 <h3>Océanie</h3>
                                 <button type="button" class="fermer" aria-label="Fermer">×</button>
@@ -717,67 +907,148 @@
                     </div>
                 </div>
 
-                <div class="d-block d-lg-none">
-                    <div class="carrousel-retenir" id="carrousel-continents">
-                        <div class="diapo-retenir">
-                            <img class="image-continent" src="./images/amerique-nord.svg"
-                                alt="Carte de l'Amérique du Nord">
-                        </div>
-                        <div class="diapo-retenir">
-                            <img class="image-continent" src="./images/amerique-sud.svg"
-                                alt="Carte de l'Amérique du Sud">
-                        </div>
-                        <div class="diapo-retenir">
-                            <img class="image-continent" src="./images/europe.svg" alt="Carte de l'Europe">
-                        </div>
-                        <div class="diapo-retenir">
-                            <img class="image-continent" src="./images/afrique.svg" alt="Carte de l'Afrique">
-                        </div>
-                        <div class="diapo-retenir">
-                            <img class="image-continent" src="./images/asie.svg" alt="Carte de l'Asie">
-                        </div>
-                        <div class="diapo-retenir">
-                            <img class="image-continent" src="./images/oceanie.svg" alt="Carte de l'Océanie">
-                        </div>
-                    </div>
-                    <div class="commandes-retenir mb-3">
-                        <button class="bouton-fleche fleche-gauche" id="continent-precedent" type="button"
-                            aria-label="Continent précédent">
-                            <img src="images/fleche.svg" alt="">
-                        </button>
-                        <p class="compteur-retenir" id="compteur-continents">01 / 06</p>
-                        <button class="bouton-fleche" id="continent-suivant" type="button"
-                            aria-label="Continent suivant">
-                            <img src="images/fleche.svg" alt="">
-                        </button>
-                    </div>
-                    <div class="fiche-continent" id="fiche-continent"></div>
-                </div>
             </div>
 
         </div>
+
     </section>
 
     <section class="parite" id="parite-et-representation">
         <div class="container-fluid zone-parite">
-            <div class="row g-0 align-items-center justify-content-center ligne-parite">
+            <div class="row g-0 align-items-center">
 
-                <div class="col-12 col-xl-auto colonne-texte-parite">
+                <div class="col-lg-5">
                     <h2 class="titre-parite">03 - Féminité & cinéma</h2>
-                    <p class="texte-parite d-none d-xl-block">Et les femmes dans tout ça ? Pendant longtemps, elles
-                        sont très peu nominées : une seule par décennie dans les années 70, 90 et 2010. Ça change un
-                        peu dans les années 2020, avec 6 nominées et 2 gagnantes. La décennie n'est pas encore
-                        terminée, donc ce chiffre peut encore évoluer.</p>
-                </div>
-
-                <div class="col-12 col-xl colonne-graphique-parite">
-                    <div class="zone-graphique-3" id="zone-graphique-3"></div>
-                    <p class="texte-parite d-xl-none">Et les femmes dans tout ça ? Pendant longtemps, elles sont très
-                        peu nominées : une seule par décennie dans les années 70, 90 et 2010. Ça change un peu dans les
+                    <p class="texte-parite">Et les femmes dans tout ça ? Pendant longtemps, elles sont très peu
+                        nominées : une seule par décennie dans les années 70, 90 et 2010. Ça change un peu dans les
                         années 2020, avec 6 nominées et 2 gagnantes. La décennie n'est pas encore terminée, donc ce
                         chiffre peut encore évoluer.</p>
                 </div>
 
+                <div class="col-lg-7">
+                    <div class="graphique-femmes" id="graphique-femmes">
+                        <h3 class="titre-graphique-femmes">Diagramme des femmes nominées par décennie</h3>
+
+                        <div class="contenu-graphique-femmes">
+                            <ul class="legende-femmes">
+                                <li><span class="carre carre-total"></span>Total des nominations</li>
+                                <li><span class="carre carre-nominees"></span>Femmes nominées</li>
+                                <li><span class="carre carre-gagnantes"></span>Femmes gagnantes</li>
+                            </ul>
+
+                            <svg viewBox="0 0 610 455">
+                                <line class="ligne-grille" x1="180" y1="0" x2="180" y2="390" />
+                                <line class="ligne-grille" x1="280" y1="0" x2="280" y2="390" />
+                                <line class="ligne-grille" x1="380" y1="0" x2="380" y2="390" />
+                                <line class="ligne-grille" x1="480" y1="0" x2="480" y2="390" />
+                                <line class="ligne-grille" x1="580" y1="0" x2="580" y2="390" />
+
+                                <line class="ligne-axe" x1="80" y1="0" x2="80" y2="390" />
+                                <line class="ligne-axe" x1="80" y1="390" x2="580" y2="390" />
+
+                                <text x="70" y="42" text-anchor="end">1970s</text>
+                                <text x="70" y="122" text-anchor="end">1990s</text>
+                                <text x="70" y="202" text-anchor="end">2000s</text>
+                                <text x="70" y="282" text-anchor="end">2010s</text>
+                                <text x="70" y="362" text-anchor="end">2020s</text>
+
+                                <text x="80" y="414" text-anchor="middle">0</text>
+                                <text x="180" y="414" text-anchor="middle">10</text>
+                                <text x="280" y="414" text-anchor="middle">20</text>
+                                <text x="380" y="414" text-anchor="middle">30</text>
+                                <text x="480" y="414" text-anchor="middle">40</text>
+                                <text x="580" y="414" text-anchor="middle">50</text>
+                                <text x="580" y="438" text-anchor="end" font-size="15">Nombre de personnes
+                                    nominées</text>
+
+                                <rect class="barre-graphique barre-total" x="80" y="10" width="500" height="18" rx="3"
+                                    data-decennie="1970s" data-categorie="total des nominations" data-valeur="50"
+                                    data-classe="carre-total" />
+                                <rect class="barre-graphique barre-nominees" x="80" y="28" width="10" height="18" rx="3"
+                                    data-decennie="1970s" data-categorie="femmes nominées" data-valeur="1"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique barre-gagnantes" x="80" y="46" width="0" height="18" rx="3"
+                                    data-decennie="1970s" data-categorie="femmes gagnantes" data-valeur="0"
+                                    data-classe="carre-gagnantes" />
+
+                                <rect class="barre-graphique barre-total" x="80" y="90" width="500" height="18" rx="3"
+                                    data-decennie="1990s" data-categorie="total des nominations" data-valeur="50"
+                                    data-classe="carre-total" />
+                                <rect class="barre-graphique barre-nominees" x="80" y="108" width="10" height="18"
+                                    rx="3" data-decennie="1990s" data-categorie="femmes nominées" data-valeur="1"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique barre-gagnantes" x="80" y="126" width="0" height="18"
+                                    rx="3" data-decennie="1990s" data-categorie="femmes gagnantes" data-valeur="0"
+                                    data-classe="carre-gagnantes" />
+
+                                <rect class="barre-graphique barre-total" x="80" y="170" width="500" height="18" rx="3"
+                                    data-decennie="2000s" data-categorie="total des nominations" data-valeur="50"
+                                    data-classe="carre-total" />
+                                <rect class="barre-graphique barre-nominees" x="80" y="188" width="20" height="18"
+                                    rx="3" data-decennie="2000s" data-categorie="femmes nominées" data-valeur="2"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique barre-gagnantes" x="80" y="206" width="10" height="18"
+                                    rx="3" data-decennie="2000s" data-categorie="femmes gagnantes" data-valeur="1"
+                                    data-classe="carre-gagnantes" />
+
+                                <rect class="barre-graphique barre-total" x="80" y="250" width="500" height="18" rx="3"
+                                    data-decennie="2010s" data-categorie="total des nominations" data-valeur="50"
+                                    data-classe="carre-total" />
+                                <rect class="barre-graphique barre-nominees" x="80" y="268" width="10" height="18"
+                                    rx="3" data-decennie="2010s" data-categorie="femmes nominées" data-valeur="1"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique barre-gagnantes" x="80" y="286" width="0" height="18"
+                                    rx="3" data-decennie="2010s" data-categorie="femmes gagnantes" data-valeur="0"
+                                    data-classe="carre-gagnantes" />
+
+                                <rect class="barre-graphique barre-total" x="80" y="330" width="300" height="18" rx="3"
+                                    data-decennie="2020s" data-categorie="total des nominations" data-valeur="30"
+                                    data-classe="carre-total" />
+                                <rect class="barre-graphique barre-nominees" x="80" y="348" width="60" height="18"
+                                    rx="3" data-decennie="2020s" data-categorie="femmes nominées" data-valeur="6"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique barre-gagnantes" x="80" y="366" width="20" height="18"
+                                    rx="3" data-decennie="2020s" data-categorie="femmes gagnantes" data-valeur="2"
+                                    data-classe="carre-gagnantes" />
+
+                                <!-- zones tactiles invisibles pour mobile : femmes nominées -->
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="10" width="100"
+                                    height="36" data-decennie="1970s" data-categorie="femmes nominées" data-valeur="1"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="90" width="100"
+                                    height="36" data-decennie="1990s" data-categorie="femmes nominées" data-valeur="1"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="170" width="100"
+                                    height="36" data-decennie="2000s" data-categorie="femmes nominées" data-valeur="2"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="250" width="100"
+                                    height="36" data-decennie="2010s" data-categorie="femmes nominées" data-valeur="1"
+                                    data-classe="carre-nominees" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="330" width="100"
+                                    height="36" data-decennie="2020s" data-categorie="femmes nominées" data-valeur="6"
+                                    data-classe="carre-nominees" />
+
+                                <!-- zones tactiles invisibles pour mobile : femmes gagnantes -->
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="46" width="100"
+                                    height="36" data-decennie="1970s" data-categorie="femmes gagnantes" data-valeur="0"
+                                    data-classe="carre-gagnantes" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="126" width="100"
+                                    height="36" data-decennie="1990s" data-categorie="femmes gagnantes" data-valeur="0"
+                                    data-classe="carre-gagnantes" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="206" width="100"
+                                    height="36" data-decennie="2000s" data-categorie="femmes gagnantes" data-valeur="1"
+                                    data-classe="carre-gagnantes" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="286" width="100"
+                                    height="36" data-decennie="2010s" data-categorie="femmes gagnantes" data-valeur="0"
+                                    data-classe="carre-gagnantes" />
+                                <rect class="barre-graphique zone-tactile d-lg-none" x="80" y="366" width="100"
+                                    height="36" data-decennie="2020s" data-categorie="femmes gagnantes" data-valeur="2"
+                                    data-classe="carre-gagnantes" />
+                            </svg>
+                        </div>
+                    </div>
+
+                </div>
             </div>
         </div>
     </section>
@@ -847,6 +1118,8 @@
         <p class="pied-logo">DataScar</p>
         <a class="pied-lien" href="mentions-legales.html">Mentions légales</a>
     </footer>
+
+    <div class="infobulle" id="infobulle"></div>
 
     <script src="script.js"></script>
 </body>

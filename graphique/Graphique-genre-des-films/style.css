@@ -1,0 +1,56 @@
+/* Conteneur principal en position relative pour caler les zones en % */
+.conteneur-graphique {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Image responsive qui occupe toute la largeur de son parent */
+.image-graphique {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Zones invisibles placées par-dessus chaque bloc de couleur */
+.zone-segment {
+  position: absolute;
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color 0.15s ease, outline 0.15s ease;
+}
+
+/* Léger retour visuel au survol d'un segment */
+.zone-segment:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  outline: 1.5px solid rgba(30, 30, 30, 0.45);
+}
+
+/* Style de l'infobulle blanche avec bordure fine grise et coins arrondis */
+.infobulle-graphique {
+  position: absolute;
+  z-index: 20;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  color: #212529;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  pointer-events: none;
+  white-space: nowrap;
+  /* Centre l'infobulle horizontalement et la remonte juste au-dessus du point */
+  transform: translate(-50%, calc(-100% - 8px));
+}
+
+/* Petit carré arrondi de la couleur du genre */
+.pastille-couleur {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+

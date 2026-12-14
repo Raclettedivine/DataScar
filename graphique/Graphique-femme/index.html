@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Bricolage+Grotesque:wght@400;700&display=swap" rel="stylesheet">
+    <title>graph 2</title>
+   
+</head>
+<body>
+    <section class="graphique-femmes" id="graphique-femmes">
+  <h2>Diagramme des femmes nominées par décennie</h2>
+
+  <div class="graphique-contenu">
+    <ul class="legende">
+      <li><span class="carre carre-total"></span>Total des nominations</li>
+      <li><span class="carre carre-nominees"></span>Femmes nominées</li>
+      <li><span class="carre carre-gagnantes"></span>Femmes gagnantes</li>
+    </ul>
+
+    <svg viewBox="0 0 610 455">
+      <line x1="180" y1="0" x2="180" y2="390" stroke="#dddddd" />
+      <line x1="280" y1="0" x2="280" y2="390" stroke="#dddddd" />
+      <line x1="380" y1="0" x2="380" y2="390" stroke="#dddddd" />
+      <line x1="480" y1="0" x2="480" y2="390" stroke="#dddddd" />
+      <line x1="580" y1="0" x2="580" y2="390" stroke="#dddddd" />
+
+      <line x1="80" y1="0" x2="80" y2="390" stroke="#222222" stroke-width="1.5" />
+      <line x1="80" y1="390" x2="580" y2="390" stroke="#222222" stroke-width="1.5" />
+
+      <text x="70" y="42" text-anchor="end">1970s</text>
+      <text x="70" y="122" text-anchor="end">1990s</text>
+      <text x="70" y="202" text-anchor="end">2000s</text>
+      <text x="70" y="282" text-anchor="end">2010s</text>
+      <text x="70" y="362" text-anchor="end">2020s</text>
+
+      <text x="80" y="414" text-anchor="middle">0</text>
+      <text x="180" y="414" text-anchor="middle">10</text>
+      <text x="280" y="414" text-anchor="middle">20</text>
+      <text x="380" y="414" text-anchor="middle">30</text>
+      <text x="480" y="414" text-anchor="middle">40</text>
+      <text x="580" y="414" text-anchor="middle">50</text>
+      <text x="580" y="438" text-anchor="end" font-size="15">Nombre de personnes nominées</text>
+
+      <rect class="barre" x="80" y="10" width="500" height="18" rx="3" fill="#69B0DC" data-decennie="1970s" data-categorie="total des nominations" data-valeur="50" data-couleur="#69B0DC" />
+      <rect class="barre" x="80" y="28" width="10" height="18" rx="3" fill="#839428" data-decennie="1970s" data-categorie="femmes nominées" data-valeur="1" data-couleur="#839428" />
+      <rect class="barre" x="80" y="46" width="0" height="18" rx="3" fill="#F7C536" data-decennie="1970s" data-categorie="femmes gagnantes" data-valeur="0" data-couleur="#F7C536" />
+
+      <rect class="barre" x="80" y="90" width="500" height="18" rx="3" fill="#69B0DC" data-decennie="1990s" data-categorie="total des nominations" data-valeur="50" data-couleur="#69B0DC" />
+      <rect class="barre" x="80" y="108" width="10" height="18" rx="3" fill="#839428" data-decennie="1990s" data-categorie="femmes nominées" data-valeur="1" data-couleur="#839428" />
+      <rect class="barre" x="80" y="126" width="0" height="18" rx="3" fill="#F7C536" data-decennie="1990s" data-categorie="femmes gagnantes" data-valeur="0" data-couleur="#F7C536" />
+
+      <rect class="barre" x="80" y="170" width="500" height="18" rx="3" fill="#69B0DC" data-decennie="2000s" data-categorie="total des nominations" data-valeur="50" data-couleur="#69B0DC" />
+      <rect class="barre" x="80" y="188" width="20" height="18" rx="3" fill="#839428" data-decennie="2000s" data-categorie="femmes nominées" data-valeur="2" data-couleur="#839428" />
+      <rect class="barre" x="80" y="206" width="10" height="18" rx="3" fill="#F7C536" data-decennie="2000s" data-categorie="femmes gagnantes" data-valeur="1" data-couleur="#F7C536" />
+
+      <rect class="barre" x="80" y="250" width="500" height="18" rx="3" fill="#69B0DC" data-decennie="2010s" data-categorie="total des nominations" data-valeur="50" data-couleur="#69B0DC" />
+      <rect class="barre" x="80" y="268" width="10" height="18" rx="3" fill="#839428" data-decennie="2010s" data-categorie="femmes nominées" data-valeur="1" data-couleur="#839428" />
+      <rect class="barre" x="80" y="286" width="0" height="18" rx="3" fill="#F7C536" data-decennie="2010s" data-categorie="femmes gagnantes" data-valeur="0" data-couleur="#F7C536" />
+
+      <rect class="barre" x="80" y="330" width="300" height="18" rx="3" fill="#69B0DC" data-decennie="2020s" data-categorie="total des nominations" data-valeur="30" data-couleur="#69B0DC" />
+      <rect class="barre" x="80" y="348" width="60" height="18" rx="3" fill="#839428" data-decennie="2020s" data-categorie="femmes nominées" data-valeur="6" data-couleur="#839428" />
+      <rect class="barre" x="80" y="366" width="20" height="18" rx="3" fill="#F7C536" data-decennie="2020s" data-categorie="femmes gagnantes" data-valeur="2" data-couleur="#F7C536" />
+    </svg>
+  </div>
+</section>
+<div class="infobulle"></div>
+</body>
