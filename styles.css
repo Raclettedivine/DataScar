@@ -27,6 +27,8 @@
     --jaune-barre: #f7c536;
     --gris-grille: #dddddd;
     --blanc: #ffffff;
+    --gris-bord: #ded7cb;
+    --fond-voile: #1e1e1e70;
 }
 
 /* ==================== GENERAL ==================== */
@@ -92,25 +94,6 @@ body {
     border: none;
 }
 
-.bouton-decouvrir,
-.bouton-decouvrir:hover,
-.bouton-decouvrir:focus {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    width: 250px;
-    height: 44px;
-    background-color: var(--bleu);
-    border-radius: 20px;
-    box-shadow: 0 3px 4px var(--ombre), 0 1px 1px var(--ombre);
-    font-family: 'Bricolage Grotesque', sans-serif;
-    font-weight: 400;
-    font-size: 0.9375rem;
-    text-decoration: none;
-    color: var(--noir-texte);
-}
-
 .barre {
     display: block;
     height: 4px;
@@ -151,7 +134,7 @@ body {
     z-index: 10;
     width: 100%;
     height: 100%;
-    background-color: #1e1e1e70;
+    background-color: var(--fond-voile);
 }
 
 .menu-ouvert {
@@ -171,13 +154,13 @@ body {
     width: 100%;
     padding: 1.25rem 1rem;
     background-color: var(--creme);
-    border-top: 1px solid #ded7cb;
+    border-top: 1px solid var(--gris-bord);
     border-bottom-left-radius: 1.25rem;
     border-bottom-right-radius: 1.25rem;
 }
 
 .element-separe {
-    border-top: 1px solid #ded7cb;
+    border-top: 1px solid var(--gris-bord);
 }
 
 .entete .lien-menu,
@@ -299,16 +282,16 @@ body {
     }
 }
 
-/* ==================== HERO ==================== */
+/* ==================== ACCROCHE ==================== */
 
-.hero {
+.accroche {
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 24px 16px 20px 16px;
 }
 
-.titre-hero {
+.titre-accroche {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -418,7 +401,7 @@ body {
     width: 100%;
 }
 
-.texte-hero {
+.texte-accroche {
     margin: 0;
     font-family: 'Bricolage Grotesque', sans-serif;
     font-weight: 500;
@@ -443,6 +426,7 @@ body {
     font-size: 0.9375rem;
     text-decoration: none;
     color: var(--noir-texte);
+    box-shadow: 0 3px 4px var(--ombre), 0 1px 1px var(--ombre);
 }
 
 .bouton-decouvrir:hover {
@@ -455,7 +439,7 @@ body {
 }
 
 @media (min-width: 1300px) {
-    .hero {
+    .accroche {
         flex-wrap: wrap;
         align-items: flex-start;
         align-content: center;
@@ -466,7 +450,7 @@ body {
         padding: 3.9375rem 2.5rem;
     }
 
-    .titre-hero {
+    .titre-accroche {
         order: 1;
         display: block;
         width: 30rem;
@@ -482,7 +466,7 @@ body {
         width: 27rem;
     }
 
-    .texte-hero {
+    .texte-accroche {
         font-size: 1.25rem;
         line-height: 1.4;
         text-align: left;
@@ -559,7 +543,7 @@ body {
     justify-content: center;
     padding: 20px 0;
     background-color: var(--vert);
-    color: var(--rose);
+    color: var(--noir-texte);
     text-align: center;
 }
 
@@ -827,8 +811,9 @@ body {
 /* ==================== GRAPHIQUE 2 ==================== */
 
 .origine {
-    background-color: var(--vert);
+    position: relative;
     overflow: hidden;
+    background-color: var(--vert);
 }
 
 .zone-drapeaux-mobile {
@@ -869,9 +854,7 @@ body {
     margin: 0 auto;
 }
 
-.contenu-origine {
-    max-width: 27.5rem;
-    margin: 0 auto 16px auto;
+.bloc-titre-origine {
     padding: 0 10px;
 }
 
@@ -883,10 +866,15 @@ body {
     font-size: 1.375rem;
     line-height: 1.3;
     text-transform: uppercase;
+    color: var(--noir-texte);
 }
 
-.colonne-gauche-origine {
+.bloc-carte-origine {
     padding: 0 10px 10px 10px;
+}
+
+.bloc-texte-origine {
+    padding: 0 10px 16px 10px;
 }
 
 .texte-origine {
@@ -899,31 +887,50 @@ body {
 }
 
 @media (min-width: 992px) {
-    .colonne-droite-origine {
+
+    /* les drapeaux sortent du flux et se collent en haut à droite */
+    .zone-drapeaux-pc {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 41.666667%;
+        height: 9.84375rem;
         padding: 0 1.25rem;
     }
 
-    .colonne-gauche-origine {
-        padding: 0 1.25rem 2rem 1.25rem;
-    }
-
-    .zone-drapeaux-pc {
-        position: relative;
-        height: 9.84375rem;
-    }
-
     .corde-drapeaux-pc {
-        position: absolute;
-        top: 0;
-        left: 0;
+        display: block;
         width: 100%;
         max-width: 25.4541rem;
         height: auto;
     }
 
-    .contenu-origine {
-        margin: 0;
-        padding: 0;
+    /* le titre se place à droite, sous les drapeaux */
+    .bloc-titre-origine {
+        float: right;
+        width: 41.666667%;
+        padding: 9.84375rem 1.25rem 0 1.25rem;
+    }
+
+    .titre-origine {
+        font-size: 1.5rem;
+        text-transform: none;
+    }
+
+    /* la carte se place à gauche */
+    .bloc-carte-origine {
+        float: left;
+        width: 58.333333%;
+        margin-top: 3rem;
+        padding: 0 1.25rem 2rem 1.25rem;
+    }
+
+    /* le texte se place à droite, sous le titre */
+    .bloc-texte-origine {
+        float: right;
+        clear: right;
+        width: 41.666667%;
+        padding: 0 1.25rem 2rem 1.25rem;
     }
 
     .texte-origine {
@@ -933,22 +940,25 @@ body {
 }
 
 @media (min-width: 1200px) {
-    .colonne-droite-origine {
+    .zone-drapeaux-pc {
         padding: 0 2.5rem 0 3.75rem;
     }
 
-    .colonne-gauche-origine {
-        padding: 0 2.5rem 3.5625rem 5rem;
-    }
-
-    .corde-drapeaux-pc {
-        left: 1rem;
+    .bloc-titre-origine {
+        padding: 9.84375rem 2.5rem 0 3.75rem;
     }
 
     .titre-origine {
-        font-size: 2.25rem;
+        font-size: 1.75rem;
         line-height: 1.25;
-        text-transform: none;
+    }
+
+    .bloc-carte-origine {
+        padding: 0 2.5rem 3.5625rem 5rem;
+    }
+
+    .bloc-texte-origine {
+        padding: 0 2.5rem 3.5625rem 3.75rem;
     }
 
     .texte-origine {
@@ -957,7 +967,7 @@ body {
     }
 }
 
-/* carte interactive */
+/* ==================== CARTE INTERACTIVE ==================== */
 
 .image-continent {
     display: block;
@@ -967,7 +977,7 @@ body {
 }
 
 .fiche-continent,
-.popup-carte {
+.fenetre-carte {
     overflow: hidden;
     background-color: var(--creme);
     border-radius: 15px;
@@ -990,7 +1000,7 @@ body {
     overflow-y: auto;
 }
 
-.bandeau-popup {
+.bandeau-fenetre {
     display: flex;
     flex-shrink: 0;
     justify-content: space-between;
@@ -999,7 +1009,7 @@ body {
     padding: 10px;
 }
 
-.bandeau-popup h3 {
+.bandeau-fenetre h3 {
     margin: 0;
     font-family: 'Shrikhand', serif;
     font-style: italic;
@@ -1134,7 +1144,7 @@ body {
     display: block;
 }
 
-.popup-carte {
+.fenetre-carte {
     display: flex;
     flex-direction: column;
     position: absolute;
@@ -1143,111 +1153,25 @@ body {
     max-height: 76.4%;
 }
 
-.popup-carte .liste-pays {
+.fenetre-carte .liste-pays {
     min-height: 0;
     overflow-y: auto;
 }
 
-.popup-carte[data-place="gauche"] {
+.fenetre-carte[data-place="gauche"] {
     left: 20%;
 }
 
-.popup-carte[data-place="nord"] {
+.fenetre-carte[data-place="nord"] {
     left: 30%;
 }
 
-.popup-carte[data-place="sud"] {
+.fenetre-carte[data-place="sud"] {
     left: 40%;
 }
 
-.popup-carte[data-place="droite"] {
+.fenetre-carte[data-place="droite"] {
     left: 55%;
-}
-
-/* ==================== GRAPHIQUE 3 ==================== */
-
-.parite {
-    padding: 1.875rem 0;
-    background-color: var(--bleu);
-    text-align: center;
-}
-
-.zone-parite {
-    padding: 0 0.625rem;
-}
-
-.titre-parite {
-    margin: 0 0 1.4375rem 0;
-    font-family: 'Shrikhand', serif;
-    font-style: italic;
-    font-weight: 400;
-    font-size: 1.375rem;
-    line-height: 1.45;
-}
-
-.zone-graphique-3 {
-    width: 100%;
-    max-width: 20.8125rem;
-    height: 17.875rem;
-    margin: 0 auto 1.4375rem auto;
-    background-color: var(--vert-clair);
-    border-radius: 0.9375rem;
-    box-shadow: 0 3px 4px var(--ombre), 0 1px 1px var(--ombre);
-}
-
-.texte-parite {
-    max-width: 20.8125rem;
-    margin: 0 auto;
-    font-family: 'Bricolage Grotesque', sans-serif;
-    font-weight: 500;
-    font-size: 1rem;
-    line-height: 1.2;
-}
-
-@media (min-width: 1200px) {
-    .parite {
-        display: flex;
-        align-items: center;
-        min-height: 33.125rem;
-        text-align: left;
-    }
-
-    .zone-parite {
-        padding: 0 2.5rem;
-    }
-
-    .ligne-parite {
-        flex-wrap: nowrap;
-    }
-
-    .colonne-texte-parite {
-        width: 29.4375rem;
-        margin-right: 4.5rem;
-        padding-bottom: 1.875rem;
-    }
-
-    .colonne-graphique-parite {
-        max-width: 49.25rem;
-    }
-
-    .titre-parite {
-        margin: 0 0 1rem 0;
-        font-size: 2.25rem;
-        line-height: 1.25;
-    }
-
-    .texte-parite {
-        max-width: none;
-        margin: 0;
-        font-size: 1.1875rem;
-        line-height: 1.42;
-    }
-
-    .zone-graphique-3 {
-        max-width: none;
-        height: 28.0625rem;
-        margin: 0;
-    }
 }
 
 /* ==================== A RETENIR ==================== */
@@ -1378,7 +1302,7 @@ body {
     justify-content: center;
     padding: 1.25rem 0.625rem;
     background-color: var(--vert);
-    color: var(--rose);
+    color: var(--noir-texte);
     text-align: center;
 }
 
@@ -1757,6 +1681,9 @@ body {
 
 @media (min-width: 1200px) {
     .parite {
+        display: flex;
+        align-items: center;
+        min-height: 33.125rem;
         padding: 2.125rem 2.5rem;
     }
 
@@ -1802,5 +1729,17 @@ body {
 
     .legende-femmes {
         align-self: flex-start;
+    }
+}
+
+/* ==================== PETITS ECRANS ==================== */
+
+@media (max-width: 379px) {
+    .accroche {
+        overflow: hidden;
+    }
+
+    .collage {
+        transform: scale(0.85);
     }
 }

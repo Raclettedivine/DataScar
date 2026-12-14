@@ -17,25 +17,15 @@ document.addEventListener("DOMContentLoaded", function () {
         prepareCarte();
         // crée une variable "fiche" qui récupère la zone de la fiche mobile
         let fiche = document.querySelector("#fiche-continent");
-        // copie dans la fiche le contenu de la première popup (Amérique du Nord)
-        fiche.innerHTML = document.querySelector("#popup-amerique-nord").innerHTML;
+        // copie dans la fiche le contenu de la première fenetre (Amérique du Nord)
+        fiche.innerHTML = document.querySelector("#fenetre-amerique-nord").innerHTML;
         // prépare le carrousel des continents
         prepareCarrousel("#carrousel-continents", "#continent-precedent", "#continent-suivant", "#compteur-continents", fiche);
     }
-    // si la page contient le graphique des femmes
-    if (document.querySelector("#graphique-femmes") != null) {
-        // prépare l'infobulle du graphique des femmes (on donne les barres à surveiller)
-        prepareInfobulle("#graphique-femmes .barre-graphique");
-    }
-
-    // =============================================================
-    //              Graphique des genres : infobulle
-    // =============================================================
-
-    // si la page contient le graphique des genres
-    if (document.querySelector("#graphique-genres") != null) {
-        // prépare l'infobulle du graphique des genres (on donne les zones à surveiller)
-        prepareInfobulle("#graphique-genres .barre-graphique");
+    // si la page contient une infobulle
+    if (document.querySelector("#infobulle") != null) {
+        // prépare l'infobulle pour les barres des graphiques 1 et 3
+        prepareInfobulle(".barre-graphique");
     }
 });
 
@@ -51,8 +41,8 @@ function prepareCarrousel(nomCarrousel, nomPrecedent, nomSuivant, nomCompteur, f
     let diapos = document.querySelectorAll(nomCarrousel + " .diapo-retenir");
     // récupère le compteur
     let compteur = document.querySelector(nomCompteur);
-    // récupère toutes les popups de la carte (pour remplir la fiche)
-    let popups = document.querySelectorAll(".popup-carte");
+    // récupère toutes les fenêtres de la carte (pour remplir la fiche)
+    let fenetres = document.querySelectorAll(".fenetre-carte");
     // crée une variable "numero" qui retient la diapo affichée (0 = la première)
     let numero = 0;
 
@@ -88,8 +78,8 @@ function prepareCarrousel(nomCarrousel, nomPrecedent, nomSuivant, nomCompteur, f
             compteur.innerHTML = "0" + (numero + 1) + " / 0" + diapos.length;
             // si ce carrousel a une fiche
             if (fiche != null) {
-                // copie dans la fiche le contenu de la popup du même continent
-                fiche.innerHTML = popups[numero].innerHTML;
+                // copie dans la fiche le contenu de la fenêtre du même continent
+                fiche.innerHTML = fenetres[numero].innerHTML;
             }
         }
     });
@@ -99,29 +89,29 @@ function prepareCarrousel(nomCarrousel, nomPrecedent, nomSuivant, nomCompteur, f
 //                  Carte interactive
 // =============================================================
 
-// crée la fonction "prepareCarte" qui gère les continents, le pin et les popups
+// crée la fonction "prepareCarte" qui gère les continents, le pin et les fenêtres
 function prepareCarte() {
     // récupère tous les continents cliquables
     let continents = document.querySelectorAll(".continent");
     // récupère tous les boutons pour fermer
-    let boutonsFermer = document.querySelectorAll(".popup-carte .fermer");
+    let boutonsFermer = document.querySelectorAll(".fenetre-carte .fermer");
 
     // pour chaque continent
     continents.forEach(function (continent) {
         // écoute le clic sur ce continent
         continent.addEventListener("click", function () {
-            // ferme la popup déjà ouverte
+            // ferme la fenêtre déjà ouverte
             fermePopup();
-            // récupère la popup dont le nom est écrit dans data-popup
-            let popup = document.querySelector("#" + continent.dataset["popup"]);
+            // récupère la fenêtre dont le nom est écrit dans data-fenetre
+            let fenetre = document.querySelector("#" + continent.dataset["fenetre"]);
             // récupère le pin
             let marqueur = document.querySelector("#marqueur");
-            // affiche la popup
-            popup.classList.add("show");
+            // affiche la fenêtre
+            fenetre.classList.add("show");
             // place le pin en largeur grâce au data-x
-            marqueur.style.left = popup.dataset["x"] + "%";
+            marqueur.style.left = fenetre.dataset["x"] + "%";
             // place le pin en hauteur grâce au data-y
-            marqueur.style.top = popup.dataset["y"] + "%";
+            marqueur.style.top = fenetre.dataset["y"] + "%";
             // affiche le pin
             marqueur.classList.add("visible");
         });
@@ -134,12 +124,12 @@ function prepareCarte() {
     });
 }
 
-// crée la fonction "fermePopup" qui cache la popup et le pin
+// crée la fonction "fermePopup" qui cache la fenêtre et le pin
 function fermePopup() {
-    // pour chaque popup
-    document.querySelectorAll(".popup-carte").forEach(function (popup) {
+    // pour chaque fenetre
+    document.querySelectorAll(".fenetre-carte").forEach(function (fenetre) {
         // enlève la classe "show" pour la cacher
-        popup.classList.remove("show");
+        fenetre.classList.remove("show");
     });
     // cache le pin
     document.querySelector("#marqueur").classList.remove("visible");
@@ -200,6 +190,12 @@ function prepareInfobulle(nomBarres) {
                 afficheInfobulle(barre, event, infobulle);
             }
         });
+    });
+
+    // écoute le défilement de la page
+    window.addEventListener("scroll", function () {
+        // cache l'infobulle pour qu'elle ne reste pas affichée au mauvais endroit
+        infobulle.classList.remove("visible");
     });
 
     // écoute le clic n'importe où dans la page

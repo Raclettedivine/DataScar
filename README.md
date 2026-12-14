@@ -1,2 +1,0 @@
-# DataScar
-SAE303
